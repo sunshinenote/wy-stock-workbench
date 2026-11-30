@@ -1,82 +1,82 @@
 [
  {
   "name": "半导体",
-  "pct": 14.97,
-  "leader": "中科仪",
-  "leader_pct": 26.0,
-  "up_count": 190,
-  "down_count": 0
+  "pct": 7.56,
+  "leader": "华海诚科",
+  "leader_pct": 20.0,
+  "up_count": 188,
+  "down_count": 2
  },
  {
-  "name": "电子化学品",
-  "pct": 14.53,
-  "leader": "菲沃泰",
-  "leader_pct": 20.03,
-  "up_count": 44,
-  "down_count": 0
- },
- {
-  "name": "通信设备",
-  "pct": 11.46,
-  "leader": "蘅东光",
-  "leader_pct": 23.03,
-  "up_count": 93,
-  "down_count": 0
- },
- {
-  "name": "软件开发",
-  "pct": 11.42,
-  "leader": "艾融软件",
-  "leader_pct": 30.0,
-  "up_count": 139,
-  "down_count": 0
- },
- {
-  "name": "IT服务",
-  "pct": 11.36,
-  "leader": "汉鑫科技",
-  "leader_pct": 29.97,
-  "up_count": 128,
+  "name": "自动化设备",
+  "pct": 7.4,
+  "leader": "鼎智科技",
+  "leader_pct": 29.93,
+  "up_count": 100,
   "down_count": 1
  },
  {
-  "name": "元件",
-  "pct": 11.22,
-  "leader": "弘信电子",
-  "leader_pct": 18.83,
-  "up_count": 63,
+  "name": "电子化学品",
+  "pct": 7.33,
+  "leader": "菲沃泰",
+  "leader_pct": 18.21,
+  "up_count": 43,
+  "down_count": 1
+ },
+ {
+  "name": "影视院线",
+  "pct": 6.52,
+  "leader": "百纳千成",
+  "leader_pct": 13.61,
+  "up_count": 20,
   "down_count": 0
  },
  {
+  "name": "通用设备",
+  "pct": 6.26,
+  "leader": "恒进感应",
+  "leader_pct": 30.0,
+  "up_count": 251,
+  "down_count": 3
+ },
+ {
+  "name": "通信设备",
+  "pct": 6.23,
+  "leader": "德科立",
+  "leader_pct": 17.34,
+  "up_count": 90,
+  "down_count": 3
+ },
+ {
+  "name": "消费电子",
+  "pct": 6.18,
+  "leader": "长盈精密",
+  "leader_pct": 20.0,
+  "up_count": 94,
+  "down_count": 2
+ },
+ {
   "name": "其他电子",
-  "pct": 11.22,
-  "leader": "赛英电子",
-  "leader_pct": 18.3,
+  "pct": 5.85,
+  "leader": "瑞可达",
+  "leader_pct": 11.36,
   "up_count": 34,
   "down_count": 0
  },
  {
-  "name": "自动化设备",
-  "pct": 11.19,
-  "leader": "田中精机",
-  "leader_pct": 20.0,
-  "up_count": 101,
+  "name": "电机",
+  "pct": 5.79,
+  "leader": "江苏雷利",
+  "leader_pct": 11.1,
+  "up_count": 26,
   "down_count": 0
  },
  {
-  "name": "军工电子",
-  "pct": 10.21,
-  "leader": "科思科技",
-  "leader_pct": 20.02,
-  "up_count": 62,
-  "down_count": 0
- },
- {
-  "name": "消费电子",
-  "pct": 10.21,
-  "leader": "胜蓝股份",
-  "leader_pct": 20.0,
-  "up_count": 95,
-  "down_count": 1
+  "name": "IT服务",
+  "pct": 5.57,
+  "leader": "汉鑫科技",
+  "leader_pct": 29.97,
+  "up_count": 127,
+  "down_count": 2
  }
 ]
