@@ -1,82 +1,82 @@
 [
  {
   "name": "IT服务",
-  "pct": 5.44,
+  "pct": 4.95,
   "leader": "汉鑫科技",
   "leader_pct": 29.97,
-  "up_count": 124,
-  "down_count": 4
- },
- {
-  "name": "软件开发",
-  "pct": 4.56,
-  "leader": "创意信息",
-  "leader_pct": 20.03,
-  "up_count": 131,
+  "up_count": 121,
   "down_count": 8
  },
  {
-  "name": "通信服务",
-  "pct": 4.53,
-  "leader": "南凌科技",
-  "leader_pct": 20.0,
-  "up_count": 38,
-  "down_count": 4
- },
- {
   "name": "黑色家电",
-  "pct": 3.58,
-  "leader": "九联科技",
-  "leader_pct": 10.2,
+  "pct": 4.34,
+  "leader": "四川长虹",
+  "leader_pct": 9.97,
   "up_count": 7,
   "down_count": 2
  },
  {
-  "name": "计算机设备",
-  "pct": 3.46,
-  "leader": "中威电子",
+  "name": "通信服务",
+  "pct": 4.16,
+  "leader": "南凌科技",
   "leader_pct": 20.0,
-  "up_count": 78,
+  "up_count": 38,
   "down_count": 5
  },
  {
+  "name": "软件开发",
+  "pct": 4.04,
+  "leader": "创意信息",
+  "leader_pct": 20.03,
+  "up_count": 132,
+  "down_count": 7
+ },
+ {
   "name": "通信设备",
-  "pct": 3.39,
-  "leader": "通宇通讯",
-  "leader_pct": 10.0,
-  "up_count": 87,
+  "pct": 3.43,
+  "leader": "浩瀚深度",
+  "leader_pct": 10.37,
+  "up_count": 86,
+  "down_count": 7
+ },
+ {
+  "name": "元件",
+  "pct": 3.3,
+  "leader": "南亚新材",
+  "leader_pct": 12.34,
+  "up_count": 59,
+  "down_count": 4
+ },
+ {
+  "name": "计算机设备",
+  "pct": 3.23,
+  "leader": "中威电子",
+  "leader_pct": 20.0,
+  "up_count": 76,
   "down_count": 6
  },
  {
   "name": "军工电子",
-  "pct": 3.24,
+  "pct": 3.21,
   "leader": "智明达",
   "leader_pct": 20.0,
-  "up_count": 58,
+  "up_count": 60,
   "down_count": 2
  },
  {
   "name": "其他电子",
-  "pct": 2.72,
-  "leader": "瑞可达",
-  "leader_pct": 10.26,
-  "up_count": 30,
-  "down_count": 4
+  "pct": 3.06,
+  "leader": "深圳华强",
+  "leader_pct": 10.02,
+  "up_count": 31,
+  "down_count": 3
  },
  {
   "name": "半导体",
-  "pct": 2.69,
-  "leader": "航宇微",
-  "leader_pct": 15.19,
-  "up_count": 176,
-  "down_count": 12
- },
- {
-  "name": "白酒",
-  "pct": 2.63,
-  "leader": "顺鑫农业",
-  "leader_pct": 10.02,
-  "up_count": 18,
-  "down_count": 0
+  "pct": 3.01,
+  "leader": "燧原科技",
+  "leader_pct": 20.0,
+  "up_count": 180,
+  "down_count": 10
  }
 ]
