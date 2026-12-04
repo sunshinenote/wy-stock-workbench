@@ -1,82 +1,82 @@
 [
  {
-  "name": "化学原料",
-  "pct": 3.51,
-  "leader": "迪尔化工",
-  "leader_pct": 29.9,
-  "up_count": 53,
-  "down_count": 6
+  "name": "白酒",
+  "pct": 2.23,
+  "leader": "金徽酒",
+  "leader_pct": 9.97,
+  "up_count": 15,
+  "down_count": 4
  },
  {
-  "name": "化学制品",
-  "pct": 3.06,
-  "leader": "正丹股份",
-  "leader_pct": 20.04,
-  "up_count": 158,
-  "down_count": 26
+  "name": "银行",
+  "pct": 0.4,
+  "leader": "中信银行",
+  "leader_pct": 3.68,
+  "up_count": 23,
+  "down_count": 16
  },
  {
-  "name": "软件开发",
-  "pct": 3.04,
-  "leader": "纬德信息",
-  "leader_pct": 20.02,
-  "up_count": 116,
-  "down_count": 23
+  "name": "机场航运",
+  "pct": -0.26,
+  "leader": "白云机场",
+  "leader_pct": 2.03,
+  "up_count": 5,
+  "down_count": 7
  },
  {
-  "name": "贵金属",
-  "pct": 2.75,
-  "leader": "晓程科技",
-  "leader_pct": 5.87,
-  "up_count": 14,
-  "down_count": 0
- },
- {
-  "name": "电子化学品",
-  "pct": 2.59,
-  "leader": "中船特气",
-  "leader_pct": 20.0,
-  "up_count": 36,
-  "down_count": 8
- },
- {
-  "name": "农化制品",
-  "pct": 2.18,
-  "leader": "雅本化学",
-  "leader_pct": 11.28,
-  "up_count": 51,
-  "down_count": 9
- },
- {
-  "name": "计算机设备",
-  "pct": 2.11,
-  "leader": "三未信安",
-  "leader_pct": 20.0,
-  "up_count": 58,
-  "down_count": 23
- },
- {
-  "name": "服装家纺",
-  "pct": 1.84,
-  "leader": "*ST棒杰",
-  "leader_pct": 10.03,
-  "up_count": 65,
-  "down_count": 8
- },
- {
-  "name": "化学纤维",
-  "pct": 1.8,
-  "leader": "神马股份",
-  "leader_pct": 9.91,
-  "up_count": 24,
+  "name": "保险",
+  "pct": -1.06,
+  "leader": "中国平安",
+  "leader_pct": -0.7,
+  "up_count": 0,
   "down_count": 5
  },
  {
-  "name": "军工电子",
-  "pct": 1.72,
-  "leader": "合众思壮",
-  "leader_pct": 10.06,
-  "up_count": 47,
-  "down_count": 13
+  "name": "黑色家电",
+  "pct": -1.09,
+  "leader": "四川长虹",
+  "leader_pct": 9.97,
+  "up_count": 2,
+  "down_count": 7
+ },
+ {
+  "name": "公路铁路运输",
+  "pct": -1.31,
+  "leader": "山东高速",
+  "leader_pct": 1.98,
+  "up_count": 9,
+  "down_count": 22
+ },
+ {
+  "name": "种植业与林业",
+  "pct": -1.66,
+  "leader": "万向德农",
+  "leader_pct": 10.0,
+  "up_count": 5,
+  "down_count": 23
+ },
+ {
+  "name": "饮料制造",
+  "pct": -1.71,
+  "leader": "燕京啤酒",
+  "leader_pct": 4.64,
+  "up_count": 13,
+  "down_count": 35
+ },
+ {
+  "name": "证券",
+  "pct": -1.83,
+  "leader": "财达证券",
+  "leader_pct": 1.44,
+  "up_count": 1,
+  "down_count": 47
+ },
+ {
+  "name": "养殖业",
+  "pct": -1.95,
+  "leader": "獐子岛",
+  "leader_pct": 4.28,
+  "up_count": 8,
+  "down_count": 28
  }
 ]
