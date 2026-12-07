@@ -1,82 +1,82 @@
 [
  {
   "name": "白酒",
-  "pct": 2.23,
+  "pct": 4.29,
   "leader": "金徽酒",
-  "leader_pct": 9.97,
-  "up_count": 15,
-  "down_count": 4
- },
- {
-  "name": "银行",
-  "pct": 0.4,
-  "leader": "中信银行",
-  "leader_pct": 3.68,
-  "up_count": 23,
-  "down_count": 16
- },
- {
-  "name": "机场航运",
-  "pct": -0.26,
-  "leader": "白云机场",
-  "leader_pct": 2.03,
-  "up_count": 5,
-  "down_count": 7
- },
- {
-  "name": "保险",
-  "pct": -1.06,
-  "leader": "中国平安",
-  "leader_pct": -0.7,
-  "up_count": 0,
-  "down_count": 5
- },
- {
-  "name": "黑色家电",
-  "pct": -1.09,
-  "leader": "四川长虹",
-  "leader_pct": 9.97,
-  "up_count": 2,
-  "down_count": 7
- },
- {
-  "name": "公路铁路运输",
-  "pct": -1.31,
-  "leader": "山东高速",
-  "leader_pct": 1.98,
-  "up_count": 9,
-  "down_count": 22
- },
- {
-  "name": "种植业与林业",
-  "pct": -1.66,
-  "leader": "万向德农",
   "leader_pct": 10.0,
-  "up_count": 5,
-  "down_count": 23
+  "up_count": 19,
+  "down_count": 0
  },
  {
   "name": "饮料制造",
-  "pct": -1.71,
-  "leader": "燕京啤酒",
-  "leader_pct": 4.64,
+  "pct": 2.5,
+  "leader": "古越龙山",
+  "leader_pct": 10.06,
+  "up_count": 33,
+  "down_count": 14
+ },
+ {
+  "name": "贵金属",
+  "pct": 2.49,
+  "leader": "株冶集团",
+  "leader_pct": 7.37,
   "up_count": 13,
-  "down_count": 35
+  "down_count": 1
  },
  {
-  "name": "证券",
-  "pct": -1.83,
-  "leader": "财达证券",
-  "leader_pct": 1.44,
-  "up_count": 1,
-  "down_count": 47
+  "name": "旅游及酒店",
+  "pct": 2.32,
+  "leader": "西安饮食",
+  "leader_pct": 10.05,
+  "up_count": 33,
+  "down_count": 0
  },
  {
-  "name": "养殖业",
-  "pct": -1.95,
-  "leader": "獐子岛",
-  "leader_pct": 4.28,
-  "up_count": 8,
-  "down_count": 28
+  "name": "港口航运",
+  "pct": 1.84,
+  "leader": "中远海能",
+  "leader_pct": 5.22,
+  "up_count": 33,
+  "down_count": 2
+ },
+ {
+  "name": "机场航运",
+  "pct": 1.66,
+  "leader": "上海机场",
+  "leader_pct": 4.16,
+  "up_count": 10,
+  "down_count": 2
+ },
+ {
+  "name": "造纸",
+  "pct": 1.63,
+  "leader": "民丰特纸",
+  "leader_pct": 10.1,
+  "up_count": 17,
+  "down_count": 6
+ },
+ {
+  "name": "美容护理",
+  "pct": 1.4,
+  "leader": "嘉亨家化",
+  "leader_pct": 10.36,
+  "up_count": 21,
+  "down_count": 12
+ },
+ {
+  "name": "黑色家电",
+  "pct": 1.26,
+  "leader": "极米科技",
+  "leader_pct": 7.68,
+  "up_count": 5,
+  "down_count": 3
+ },
+ {
+  "name": "零售",
+  "pct": 1.15,
+  "leader": "家家悦",
+  "leader_pct": 10.05,
+  "up_count": 49,
+  "down_count": 20
  }
 ]
