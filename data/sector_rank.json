@@ -1,82 +1,82 @@
 [
  {
-  "name": "白酒",
-  "pct": 4.29,
-  "leader": "金徽酒",
-  "leader_pct": 10.0,
-  "up_count": 19,
+  "name": "贵金属",
+  "pct": 6.23,
+  "leader": "四川黄金",
+  "leader_pct": 10.01,
+  "up_count": 14,
   "down_count": 0
  },
  {
-  "name": "饮料制造",
-  "pct": 2.5,
-  "leader": "古越龙山",
-  "leader_pct": 10.06,
-  "up_count": 33,
-  "down_count": 14
+  "name": "金属新材料",
+  "pct": 6.13,
+  "leader": "有研粉材",
+  "leader_pct": 15.36,
+  "up_count": 34,
+  "down_count": 0
  },
  {
-  "name": "贵金属",
-  "pct": 2.49,
-  "leader": "株冶集团",
-  "leader_pct": 7.37,
-  "up_count": 13,
+  "name": "军工电子",
+  "pct": 5.5,
+  "leader": "智明达",
+  "leader_pct": 16.19,
+  "up_count": 61,
   "down_count": 1
  },
  {
-  "name": "旅游及酒店",
-  "pct": 2.32,
-  "leader": "西安饮食",
-  "leader_pct": 10.05,
-  "up_count": 33,
+  "name": "军工装备",
+  "pct": 5.49,
+  "leader": "爱乐达",
+  "leader_pct": 20.0,
+  "up_count": 80,
+  "down_count": 2
+ },
+ {
+  "name": "电机",
+  "pct": 4.92,
+  "leader": "华新精科",
+  "leader_pct": 8.82,
+  "up_count": 26,
   "down_count": 0
  },
  {
-  "name": "港口航运",
-  "pct": 1.84,
-  "leader": "中远海能",
-  "leader_pct": 5.22,
-  "up_count": 33,
-  "down_count": 2
+  "name": "小金属",
+  "pct": 4.79,
+  "leader": "西部材料",
+  "leader_pct": 10.0,
+  "up_count": 30,
+  "down_count": 0
  },
  {
-  "name": "机场航运",
-  "pct": 1.66,
-  "leader": "上海机场",
-  "leader_pct": 4.16,
-  "up_count": 10,
-  "down_count": 2
+  "name": "半导体",
+  "pct": 4.79,
+  "leader": "联芸科技",
+  "leader_pct": 20.0,
+  "up_count": 181,
+  "down_count": 9
  },
  {
-  "name": "造纸",
-  "pct": 1.63,
-  "leader": "民丰特纸",
-  "leader_pct": 10.1,
-  "up_count": 17,
+  "name": "通用设备",
+  "pct": 4.78,
+  "leader": "华辰装备",
+  "leader_pct": 20.01,
+  "up_count": 249,
   "down_count": 6
  },
  {
-  "name": "美容护理",
-  "pct": 1.4,
-  "leader": "嘉亨家化",
-  "leader_pct": 10.36,
-  "up_count": 21,
-  "down_count": 12
- },
- {
-  "name": "黑色家电",
-  "pct": 1.26,
-  "leader": "极米科技",
-  "leader_pct": 7.68,
-  "up_count": 5,
+  "name": "自动化设备",
+  "pct": 4.76,
+  "leader": "猎奇智能",
+  "leader_pct": 372.68,
+  "up_count": 100,
   "down_count": 3
  },
  {
-  "name": "零售",
-  "pct": 1.15,
-  "leader": "家家悦",
-  "leader_pct": 10.05,
-  "up_count": 49,
-  "down_count": 20
+  "name": "消费电子",
+  "pct": 4.57,
+  "leader": "智动力",
+  "leader_pct": 12.92,
+  "up_count": 92,
+  "down_count": 4
  }
 ]
