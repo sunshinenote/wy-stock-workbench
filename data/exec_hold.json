@@ -17,12 +17,12 @@
    "last_date": "2026-11-18"
   },
   {
-   "code": "002096",
-   "name": "易普力",
+   "code": "920168",
+   "name": "通宝光电",
    "count": 40,
    "dec_count": 0,
-   "first_date": "2026-06-12",
-   "last_date": "2026-11-27"
+   "first_date": "2026-07-23",
+   "last_date": "2026-12-08"
   },
   {
    "code": "603098",
@@ -33,12 +33,12 @@
    "last_date": "2026-12-04"
   },
   {
-   "code": "920168",
-   "name": "通宝光电",
+   "code": "002096",
+   "name": "易普力",
    "count": 39,
    "dec_count": 0,
-   "first_date": "2026-07-23",
-   "last_date": "2026-12-04"
+   "first_date": "2026-06-12",
+   "last_date": "2026-11-27"
   },
   {
    "code": "600165",
@@ -81,22 +81,6 @@
    "last_date": "2026-11-23"
   },
   {
-   "code": "600141",
-   "name": "兴发集团",
-   "count": 27,
-   "dec_count": 0,
-   "first_date": "2026-10-21",
-   "last_date": "2026-10-23"
-  },
-  {
-   "code": "002601",
-   "name": "龙佰集团",
-   "count": 27,
-   "dec_count": 0,
-   "first_date": "2026-06-08",
-   "last_date": "2026-07-28"
-  },
-  {
    "code": "601615",
    "name": "明阳智能",
    "count": 26,
@@ -113,12 +97,28 @@
    "last_date": "2026-09-21"
   },
   {
+   "code": "002601",
+   "name": "龙佰集团",
+   "count": 26,
+   "dec_count": 0,
+   "first_date": "2026-06-08",
+   "last_date": "2026-07-28"
+  },
+  {
    "code": "301533",
    "name": "威马农机",
    "count": 24,
    "dec_count": 4,
    "first_date": "2026-07-24",
    "last_date": "2026-09-11"
+  },
+  {
+   "code": "301267",
+   "name": "华厦眼科",
+   "count": 22,
+   "dec_count": 0,
+   "first_date": "2026-09-02",
+   "last_date": "2026-11-16"
   }
  ],
  "prior": [
@@ -133,7 +133,7 @@
   {
    "code": "002637",
    "name": "赞宇科技",
-   "count": 40,
+   "count": 41,
    "dec_count": 0,
    "first_date": "2026-03-19",
    "last_date": "2026-05-29"
@@ -149,7 +149,7 @@
   {
    "code": "300304",
    "name": "云意电气",
-   "count": 27,
+   "count": 25,
    "dec_count": 0,
    "first_date": "2025-12-17",
    "last_date": "2026-05-26"
@@ -157,18 +157,10 @@
   {
    "code": "002832",
    "name": "比音勒芬",
-   "count": 23,
+   "count": 22,
    "dec_count": 0,
    "first_date": "2026-03-06",
    "last_date": "2026-06-04"
-  },
-  {
-   "code": "300760",
-   "name": "迈瑞医疗",
-   "count": 20,
-   "dec_count": 0,
-   "first_date": "2025-12-09",
-   "last_date": "2026-06-09"
   },
   {
    "code": "600763",
@@ -177,6 +169,14 @@
    "dec_count": 0,
    "first_date": "2026-02-13",
    "last_date": "2026-06-10"
+  },
+  {
+   "code": "300760",
+   "name": "迈瑞医疗",
+   "count": 19,
+   "dec_count": 0,
+   "first_date": "2025-12-11",
+   "last_date": "2026-06-09"
   },
   {
    "code": "600873",
@@ -189,7 +189,7 @@
   {
    "code": "002517",
    "name": "恺英网络",
-   "count": 16,
+   "count": 17,
    "dec_count": 0,
    "first_date": "2026-06-10",
    "last_date": "2026-06-10"
@@ -211,14 +211,6 @@
    "last_date": "2026-01-04"
   },
   {
-   "code": "600765",
-   "name": "中航重机",
-   "count": 15,
-   "dec_count": 0,
-   "first_date": "2026-03-16",
-   "last_date": "2026-05-27"
-  },
-  {
    "code": "300190",
    "name": "维尔利",
    "count": 15,
@@ -227,12 +219,20 @@
    "last_date": "2026-04-08"
   },
   {
+   "code": "600141",
+   "name": "兴发集团",
+   "count": 14,
+   "dec_count": 0,
+   "first_date": "2026-06-12",
+   "last_date": "2026-06-12"
+  },
+  {
    "code": "603031",
    "name": "安孚科技",
    "count": 13,
    "dec_count": 0,
    "first_date": "2026-03-17",
-   "last_date": "2026-06-11"
+   "last_date": "2026-06-12"
   },
   {
    "code": "600760",
@@ -243,5 +243,5 @@
    "last_date": "2026-06-05"
   }
  ],
- "prior_range": "2025-12-09 ~ 2026-06-11"
+ "prior_range": "2025-12-10 ~ 2026-06-12"
 }
