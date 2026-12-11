@@ -1,82 +1,82 @@
 [
  {
-  "name": "旅游及酒店",
-  "pct": 5.89,
-  "leader": "西域旅游",
-  "leader_pct": 20.01,
-  "up_count": 34,
-  "down_count": 1
- },
- {
-  "name": "白酒",
-  "pct": 4.07,
-  "leader": "酒鬼酒",
-  "leader_pct": 10.02,
-  "up_count": 19,
-  "down_count": 0
- },
- {
-  "name": "饮料制造",
-  "pct": 3.98,
-  "leader": "菊乐股份",
-  "leader_pct": 13.72,
-  "up_count": 47,
-  "down_count": 1
- },
- {
-  "name": "食品加工制造",
-  "pct": 3.78,
-  "leader": "青海春天",
-  "leader_pct": 10.08,
-  "up_count": 65,
-  "down_count": 1
- },
- {
-  "name": "美容护理",
-  "pct": 3.37,
-  "leader": "朗姿股份",
+  "name": "教育",
+  "pct": 1.73,
+  "leader": "传智教育",
   "leader_pct": 10.01,
-  "up_count": 32,
+  "up_count": 9,
+  "down_count": 5
+ },
+ {
+  "name": "旅游及酒店",
+  "pct": 1.57,
+  "leader": "峨眉山A",
+  "leader_pct": 9.99,
+  "up_count": 20,
+  "down_count": 14
+ },
+ {
+  "name": "厨卫电器",
+  "pct": 1.57,
+  "leader": "老板电器",
+  "leader_pct": 5.93,
+  "up_count": 8,
   "down_count": 1
  },
  {
-  "name": "零售",
-  "pct": 2.95,
-  "leader": "孩子王",
-  "leader_pct": 12.82,
-  "up_count": 68,
-  "down_count": 2
- },
- {
-  "name": "互联网电商",
-  "pct": 2.65,
-  "leader": "星徽股份",
-  "leader_pct": 11.18,
-  "up_count": 19,
-  "down_count": 1
- },
- {
-  "name": "家居用品",
-  "pct": 2.54,
-  "leader": "德尔未来",
-  "leader_pct": 10.03,
-  "up_count": 90,
-  "down_count": 8
+  "name": "种植业与林业",
+  "pct": 1.34,
+  "leader": "大禹节水",
+  "leader_pct": 7.52,
+  "up_count": 24,
+  "down_count": 5
  },
  {
   "name": "农产品加工",
-  "pct": 2.48,
-  "leader": "欧福蛋业",
-  "leader_pct": 12.6,
-  "up_count": 41,
-  "down_count": 2
+  "pct": 1.2,
+  "leader": "百洋股份",
+  "leader_pct": 10.06,
+  "up_count": 27,
+  "down_count": 15
  },
  {
-  "name": "医疗服务",
-  "pct": 2.44,
-  "leader": "数字人",
-  "leader_pct": 26.33,
-  "up_count": 53,
-  "down_count": 3
+  "name": "养殖业",
+  "pct": 1.04,
+  "leader": "天山生物",
+  "leader_pct": 20.0,
+  "up_count": 21,
+  "down_count": 14
+ },
+ {
+  "name": "饮料制造",
+  "pct": 1.0,
+  "leader": "一鸣食品",
+  "leader_pct": 10.02,
+  "up_count": 30,
+  "down_count": 15
+ },
+ {
+  "name": "造纸",
+  "pct": 0.93,
+  "leader": "恒丰纸业",
+  "leader_pct": 9.99,
+  "up_count": 14,
+  "down_count": 9
+ },
+ {
+  "name": "电力",
+  "pct": 0.88,
+  "leader": "华电辽能",
+  "leader_pct": 10.04,
+  "up_count": 77,
+  "down_count": 27
+ },
+ {
+  "name": "食品加工制造",
+  "pct": 0.82,
+  "leader": "青岛食品",
+  "leader_pct": 10.03,
+  "up_count": 39,
+  "down_count": 24
  }
 ]
