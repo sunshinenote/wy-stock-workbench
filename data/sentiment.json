@@ -1,538 +1,588 @@
 {
- "date": "2026-12-10",
- "zt": 53,
- "dt": 7,
- "zb": 21,
- "zb_rate": 28.4,
- "max_lb": 5,
+ "date": "2026-12-11",
+ "zt": 59,
+ "dt": 1,
+ "zb": 30,
+ "zb_rate": 33.7,
+ "max_lb": 4,
  "lb_dist": [
   {
    "lb": 1,
-   "count": 38
+   "count": 46
   },
   {
    "lb": 2,
-   "count": 10
+   "count": 7
   },
   {
    "lb": 3,
-   "count": 3
-  },
-  {
-   "lb": 4,
-   "count": 1
-  },
-  {
-   "lb": 5,
-   "count": 1
-  }
- ],
- "score": 56,
- "level": "发酵",
- "note": "",
- "industries": [
-  {
-   "name": "汽车零部",
    "count": 4
   },
   {
-   "name": "计算机设",
+   "lb": 4,
+   "count": 2
+  }
+ ],
+ "score": 52,
+ "level": "复苏",
+ "note": "",
+ "industries": [
+  {
+   "name": "旅游及景",
+   "count": 6
+  },
+  {
+   "name": "通信服务",
    "count": 3
   },
   {
-   "name": "IT服务Ⅱ",
+   "name": "汽车零部",
    "count": 3
   },
   {
-   "name": "自动化设",
+   "name": "房地产开",
    "count": 3
   },
   {
-   "name": "酒店餐饮",
+   "name": "通用设备",
    "count": 2
   },
   {
-   "name": "软件开发",
+   "name": "半导体",
    "count": 2
   }
  ],
  "zt_list": [
   {
-   "code": "000521",
-   "name": "长虹美菱",
-   "lb": 4,
-   "industry": "白色家电",
+   "code": "002248",
+   "name": "华东数控",
+   "lb": 1,
+   "industry": "通用设备",
    "fb_time": "092500",
-   "zt_stat": "4/4",
-   "turnover": 35.15
+   "zt_stat": "1/1",
+   "turnover": 23.5
   },
   {
-   "code": "000721",
-   "name": "西安饮食",
-   "lb": 3,
-   "industry": "酒店餐饮",
+   "code": "002685",
+   "name": "华东重机",
+   "lb": 1,
+   "industry": "工程机械",
    "fb_time": "092500",
-   "zt_stat": "6/4",
-   "turnover": 2.4
+   "zt_stat": "1/1",
+   "turnover": 8.84
   },
   {
    "code": "002786",
    "name": "银宝山新",
-   "lb": 2,
+   "lb": 3,
    "industry": "专用设备",
    "fb_time": "092500",
-   "zt_stat": "2/2",
-   "turnover": 1.07
+   "zt_stat": "3/3",
+   "turnover": 1.0
   },
   {
-   "code": "603316",
-   "name": "诚邦股份",
-   "lb": 2,
-   "industry": "半导体",
+   "code": "002148",
+   "name": "北纬科技",
+   "lb": 1,
+   "industry": "通信服务",
    "fb_time": "093000",
-   "zt_stat": "2/2",
-   "turnover": 2.31
-  },
-  {
-   "code": "002338",
-   "name": "奥普光电",
-   "lb": 2,
-   "industry": "军工电子",
-   "fb_time": "093003",
-   "zt_stat": "2/2",
-   "turnover": 3.75
-  },
-  {
-   "code": "600467",
-   "name": "好当家",
-   "lb": 2,
-   "industry": "渔业",
-   "fb_time": "093012",
-   "zt_stat": "20/10",
-   "turnover": 33.68
-  },
-  {
-   "code": "600255",
-   "name": "鑫科材料",
-   "lb": 2,
-   "industry": "金属新材",
-   "fb_time": "093020",
-   "zt_stat": "2/2",
-   "turnover": 14.93
-  },
-  {
-   "code": "600173",
-   "name": "卧龙新能",
-   "lb": 2,
-   "industry": "房地产开",
-   "fb_time": "093043",
-   "zt_stat": "2/2",
-   "turnover": 6.71
-  },
-  {
-   "code": "600654",
-   "name": "中安科",
-   "lb": 1,
-   "industry": "软件开发",
-   "fb_time": "093113",
    "zt_stat": "1/1",
-   "turnover": 2.13
-  },
-  {
-   "code": "001255",
-   "name": "博菲电气",
-   "lb": 1,
-   "industry": "塑料",
-   "fb_time": "093318",
-   "zt_stat": "5/4",
-   "turnover": 18.48
-  },
-  {
-   "code": "600198",
-   "name": "大唐电信",
-   "lb": 1,
-   "industry": "通信设备",
-   "fb_time": "093416",
-   "zt_stat": "6/4",
-   "turnover": 7.52
-  },
-  {
-   "code": "002268",
-   "name": "电科网安",
-   "lb": 5,
-   "industry": "计算机设",
-   "fb_time": "093448",
-   "zt_stat": "8/6",
-   "turnover": 21.82
-  },
-  {
-   "code": "002657",
-   "name": "中科金财",
-   "lb": 1,
-   "industry": "IT服务Ⅱ",
-   "fb_time": "093527",
-   "zt_stat": "1/1",
-   "turnover": 4.64
-  },
-  {
-   "code": "002076",
-   "name": "星光股份",
-   "lb": 1,
-   "industry": "照明设备",
-   "fb_time": "093821",
-   "zt_stat": "7/4",
-   "turnover": 28.86
-  },
-  {
-   "code": "003005",
-   "name": "竞业达",
-   "lb": 1,
-   "industry": "IT服务Ⅱ",
-   "fb_time": "093951",
-   "zt_stat": "3/2",
-   "turnover": 13.71
-  },
-  {
-   "code": "003033",
-   "name": "征和工业",
-   "lb": 1,
-   "industry": "摩托车及",
-   "fb_time": "094118",
-   "zt_stat": "1/1",
-   "turnover": 4.78
-  },
-  {
-   "code": "300215",
-   "name": "电科院",
-   "lb": 1,
-   "industry": "专业服务",
-   "fb_time": "094200",
-   "zt_stat": "1/1",
-   "turnover": 9.52
-  },
-  {
-   "code": "603203",
-   "name": "快克智能",
-   "lb": 1,
-   "industry": "自动化设",
-   "fb_time": "094202",
-   "zt_stat": "1/1",
-   "turnover": 4.72
-  },
-  {
-   "code": "002456",
-   "name": "欧菲光",
-   "lb": 2,
-   "industry": "光学光电",
-   "fb_time": "094215",
-   "zt_stat": "2/2",
-   "turnover": 10.9
-  },
-  {
-   "code": "603320",
-   "name": "迪贝电气",
-   "lb": 1,
-   "industry": "电机Ⅱ",
-   "fb_time": "094343",
-   "zt_stat": "1/1",
-   "turnover": 5.58
-  },
-  {
-   "code": "002339",
-   "name": "积成电子",
-   "lb": 1,
-   "industry": "电网设备",
-   "fb_time": "094427",
-   "zt_stat": "1/1",
-   "turnover": 3.49
-  },
-  {
-   "code": "002164",
-   "name": "宁波东力",
-   "lb": 2,
-   "industry": "通用设备",
-   "fb_time": "094615",
-   "zt_stat": "13/7",
-   "turnover": 17.68
-  },
-  {
-   "code": "301252",
-   "name": "同星科技",
-   "lb": 1,
-   "industry": "家电零部",
-   "fb_time": "094954",
-   "zt_stat": "1/1",
-   "turnover": 10.94
-  },
-  {
-   "code": "002889",
-   "name": "东方嘉盛",
-   "lb": 1,
-   "industry": "物流",
-   "fb_time": "095536",
-   "zt_stat": "6/3",
-   "turnover": 24.65
-  },
-  {
-   "code": "603040",
-   "name": "新坐标",
-   "lb": 3,
-   "industry": "汽车零部",
-   "fb_time": "095756",
-   "zt_stat": "13/7",
-   "turnover": 5.65
-  },
-  {
-   "code": "000555",
-   "name": "神州信息",
-   "lb": 1,
-   "industry": "IT服务Ⅱ",
-   "fb_time": "095815",
-   "zt_stat": "9/5",
-   "turnover": 20.15
-  },
-  {
-   "code": "603360",
-   "name": "百傲化学",
-   "lb": 2,
-   "industry": "农化制品",
-   "fb_time": "100621",
-   "zt_stat": "2/2",
-   "turnover": 5.97
-  },
-  {
-   "code": "688698",
-   "name": "伟创电气",
-   "lb": 1,
-   "industry": "自动化设",
-   "fb_time": "100802",
-   "zt_stat": "1/1",
-   "turnover": 11.74
-  },
-  {
-   "code": "001212",
-   "name": "中旗新材",
-   "lb": 1,
-   "industry": "装修建材",
-   "fb_time": "100942",
-   "zt_stat": "1/1",
-   "turnover": 3.12
+   "turnover": 30.26
   },
   {
    "code": "603370",
    "name": "华新精科",
-   "lb": 1,
+   "lb": 2,
    "industry": "电机Ⅱ",
-   "fb_time": "101214",
-   "zt_stat": "1/1",
-   "turnover": 9.24
+   "fb_time": "093002",
+   "zt_stat": "2/2",
+   "turnover": 3.28
   },
   {
-   "code": "000888",
-   "name": "峨眉山Ａ",
-   "lb": 1,
-   "industry": "旅游及景",
-   "fb_time": "102457",
-   "zt_stat": "1/1",
-   "turnover": 12.07
+   "code": "603316",
+   "name": "诚邦股份",
+   "lb": 3,
+   "industry": "半导体",
+   "fb_time": "093010",
+   "zt_stat": "3/3",
+   "turnover": 16.14
   },
   {
-   "code": "000592",
-   "name": "平潭发展",
-   "lb": 1,
-   "industry": "林业Ⅱ",
-   "fb_time": "102842",
-   "zt_stat": "1/1",
-   "turnover": 15.04
-  },
-  {
-   "code": "002724",
-   "name": "海洋王",
-   "lb": 1,
-   "industry": "照明设备",
-   "fb_time": "103339",
-   "zt_stat": "1/1",
-   "turnover": 17.95
-  },
-  {
-   "code": "603025",
-   "name": "大豪科技",
-   "lb": 1,
+   "code": "603203",
+   "name": "快克智能",
+   "lb": 2,
    "industry": "自动化设",
-   "fb_time": "105001",
-   "zt_stat": "1/1",
-   "turnover": 2.02
-  },
-  {
-   "code": "000905",
-   "name": "厦门港务",
-   "lb": 1,
-   "industry": "航运港口",
-   "fb_time": "111342",
-   "zt_stat": "1/1",
-   "turnover": 6.38
-  },
-  {
-   "code": "603929",
-   "name": "亚翔集成",
-   "lb": 1,
-   "industry": "专业工程",
-   "fb_time": "111720",
-   "zt_stat": "1/1",
-   "turnover": 4.26
-  },
-  {
-   "code": "000428",
-   "name": "华天酒店",
-   "lb": 1,
-   "industry": "酒店餐饮",
-   "fb_time": "130300",
-   "zt_stat": "1/1",
-   "turnover": 7.82
-  },
-  {
-   "code": "600749",
-   "name": "西藏旅游",
-   "lb": 1,
-   "industry": "旅游及景",
-   "fb_time": "130331",
-   "zt_stat": "1/1",
-   "turnover": 9.57
-  },
-  {
-   "code": "603122",
-   "name": "合富中国",
-   "lb": 1,
-   "industry": "医疗服务",
-   "fb_time": "131145",
-   "zt_stat": "1/1",
-   "turnover": 13.55
-  },
-  {
-   "code": "600114",
-   "name": "东睦股份",
-   "lb": 1,
-   "industry": "通用设备",
-   "fb_time": "131430",
-   "zt_stat": "1/1",
-   "turnover": 4.72
-  },
-  {
-   "code": "002017",
-   "name": "东信和平",
-   "lb": 1,
-   "industry": "通信设备",
-   "fb_time": "132330",
-   "zt_stat": "1/1",
-   "turnover": 9.74
-  },
-  {
-   "code": "003029",
-   "name": "吉大正元",
-   "lb": 1,
-   "industry": "软件开发",
-   "fb_time": "132948",
-   "zt_stat": "8/4",
-   "turnover": 28.08
-  },
-  {
-   "code": "603955",
-   "name": "灵动股份",
-   "lb": 1,
-   "industry": "基础建设",
-   "fb_time": "133102",
-   "zt_stat": "1/1",
-   "turnover": 8.09
-  },
-  {
-   "code": "000066",
-   "name": "中国长城",
-   "lb": 1,
-   "industry": "计算机设",
-   "fb_time": "133715",
-   "zt_stat": "4/2",
-   "turnover": 11.92
+   "fb_time": "093014",
+   "zt_stat": "2/2",
+   "turnover": 3.0
   },
   {
    "code": "605366",
    "name": "宏柏新材",
-   "lb": 1,
+   "lb": 2,
    "industry": "化学制品",
-   "fb_time": "133735",
-   "zt_stat": "1/1",
-   "turnover": 3.96
+   "fb_time": "093029",
+   "zt_stat": "2/2",
+   "turnover": 1.51
   },
   {
-   "code": "600120",
-   "name": "浙江东方",
+   "code": "002017",
+   "name": "东信和平",
+   "lb": 2,
+   "industry": "通信设备",
+   "fb_time": "093033",
+   "zt_stat": "6/3",
+   "turnover": 7.0
+  },
+  {
+   "code": "603166",
+   "name": "福达股份",
    "lb": 1,
-   "industry": "多元金融",
-   "fb_time": "134208",
-   "zt_stat": "4/2",
+   "industry": "汽车零部",
+   "fb_time": "093054",
+   "zt_stat": "1/1",
+   "turnover": 5.22
+  },
+  {
+   "code": "002642",
+   "name": "荣联科技",
+   "lb": 1,
+   "industry": "IT服务Ⅱ",
+   "fb_time": "093106",
+   "zt_stat": "15/8",
+   "turnover": 48.18
+  },
+  {
+   "code": "000721",
+   "name": "西安饮食",
+   "lb": 4,
+   "industry": "酒店餐饮",
+   "fb_time": "093112",
+   "zt_stat": "7/5",
+   "turnover": 12.99
+  },
+  {
+   "code": "002123",
+   "name": "梦网科技",
+   "lb": 1,
+   "industry": "通信服务",
+   "fb_time": "093115",
+   "zt_stat": "3/2",
+   "turnover": 3.53
+  },
+  {
+   "code": "002696",
+   "name": "百洋股份",
+   "lb": 1,
+   "industry": "饲料",
+   "fb_time": "093206",
+   "zt_stat": "3/2",
+   "turnover": 14.48
+  },
+  {
+   "code": "688651",
+   "name": "盛邦安全",
+   "lb": 1,
+   "industry": "软件开发",
+   "fb_time": "093211",
+   "zt_stat": "1/1",
+   "turnover": 29.73
+  },
+  {
+   "code": "000888",
+   "name": "峨眉山Ａ",
+   "lb": 2,
+   "industry": "旅游及景",
+   "fb_time": "093215",
+   "zt_stat": "2/2",
+   "turnover": 9.12
+  },
+  {
+   "code": "603890",
+   "name": "春秋电子",
+   "lb": 1,
+   "industry": "消费电子",
+   "fb_time": "093427",
+   "zt_stat": "1/1",
+   "turnover": 2.76
+  },
+  {
+   "code": "003004",
+   "name": "声迅股份",
+   "lb": 1,
+   "industry": "计算机设",
+   "fb_time": "093509",
+   "zt_stat": "1/1",
+   "turnover": 2.99
+  },
+  {
+   "code": "000910",
+   "name": "大亚圣象",
+   "lb": 1,
+   "industry": "家居用品",
+   "fb_time": "093603",
+   "zt_stat": "1/1",
+   "turnover": 1.36
+  },
+  {
+   "code": "002631",
+   "name": "德尔未来",
+   "lb": 1,
+   "industry": "家居用品",
+   "fb_time": "093745",
+   "zt_stat": "1/1",
+   "turnover": 1.45
+  },
+  {
+   "code": "002406",
+   "name": "远东传动",
+   "lb": 1,
+   "industry": "汽车零部",
+   "fb_time": "093912",
+   "zt_stat": "1/1",
+   "turnover": 8.29
+  },
+  {
+   "code": "603191",
+   "name": "望变电气",
+   "lb": 1,
+   "industry": "电网设备",
+   "fb_time": "093952",
+   "zt_stat": "1/1",
+   "turnover": 3.76
+  },
+  {
+   "code": "600702",
+   "name": "舍得酒业",
+   "lb": 1,
+   "industry": "白酒Ⅱ",
+   "fb_time": "094143",
+   "zt_stat": "1/1",
+   "turnover": 3.16
+  },
+  {
+   "code": "600712",
+   "name": "南宁百货",
+   "lb": 1,
+   "industry": "一般零售",
+   "fb_time": "094428",
+   "zt_stat": "3/2",
+   "turnover": 7.86
+  },
+  {
+   "code": "000978",
+   "name": "桂林旅游",
+   "lb": 1,
+   "industry": "旅游及景",
+   "fb_time": "094945",
+   "zt_stat": "1/1",
+   "turnover": 14.93
+  },
+  {
+   "code": "600749",
+   "name": "西藏旅游",
+   "lb": 2,
+   "industry": "旅游及景",
+   "fb_time": "095213",
+   "zt_stat": "2/2",
+   "turnover": 10.85
+  },
+  {
+   "code": "600381",
+   "name": "青海春天",
+   "lb": 1,
+   "industry": "食品加工",
+   "fb_time": "095250",
+   "zt_stat": "1/1",
+   "turnover": 10.15
+  },
+  {
+   "code": "000812",
+   "name": "陕西金叶",
+   "lb": 1,
+   "industry": "包装印刷",
+   "fb_time": "095521",
+   "zt_stat": "1/1",
+   "turnover": 4.97
+  },
+  {
+   "code": "600797",
+   "name": "浙大网新",
+   "lb": 1,
+   "industry": "IT服务Ⅱ",
+   "fb_time": "095843",
+   "zt_stat": "1/1",
+   "turnover": 6.03
+  },
+  {
+   "code": "605577",
+   "name": "龙版传媒",
+   "lb": 1,
+   "industry": "出版",
+   "fb_time": "095920",
+   "zt_stat": "1/1",
    "turnover": 6.7
   },
   {
-   "code": "603418",
-   "name": "友升股份",
+   "code": "000668",
+   "name": "荣丰控股",
    "lb": 1,
-   "industry": "汽车零部",
-   "fb_time": "134419",
-   "zt_stat": "1/1",
-   "turnover": 6.98
+   "industry": "房地产开",
+   "fb_time": "095933",
+   "zt_stat": "6/3",
+   "turnover": 4.95
   },
   {
-   "code": "300386",
-   "name": "飞天诚信",
+   "code": "002354",
+   "name": "天娱数科",
    "lb": 1,
-   "industry": "计算机设",
-   "fb_time": "135936",
+   "industry": "广告营销",
+   "fb_time": "100233",
    "zt_stat": "1/1",
-   "turnover": 24.74
-  },
-  {
-   "code": "603357",
-   "name": "设计总院",
-   "lb": 1,
-   "industry": "工程咨询",
-   "fb_time": "140658",
-   "zt_stat": "1/1",
-   "turnover": 3.19
+   "turnover": 23.54
   },
   {
    "code": "002467",
    "name": "二六三",
-   "lb": 2,
+   "lb": 3,
    "industry": "通信服务",
-   "fb_time": "141736",
+   "fb_time": "100351",
+   "zt_stat": "3/3",
+   "turnover": 16.48
+  },
+  {
+   "code": "002059",
+   "name": "云南旅游",
+   "lb": 1,
+   "industry": "旅游及景",
+   "fb_time": "100521",
+   "zt_stat": "1/1",
+   "turnover": 8.78
+  },
+  {
+   "code": "000430",
+   "name": "张家界",
+   "lb": 1,
+   "industry": "旅游及景",
+   "fb_time": "100851",
+   "zt_stat": "1/1",
+   "turnover": 11.51
+  },
+  {
+   "code": "002868",
+   "name": "绿康生化",
+   "lb": 1,
+   "industry": "动物保健",
+   "fb_time": "101309",
+   "zt_stat": "8/4",
+   "turnover": 10.69
+  },
+  {
+   "code": "605179",
+   "name": "一鸣食品",
+   "lb": 1,
+   "industry": "饮料乳品",
+   "fb_time": "101723",
+   "zt_stat": "3/2",
+   "turnover": 7.62
+  },
+  {
+   "code": "300859",
+   "name": "西域旅游",
+   "lb": 1,
+   "industry": "旅游及景",
+   "fb_time": "101812",
+   "zt_stat": "1/1",
+   "turnover": 14.89
+  },
+  {
+   "code": "000799",
+   "name": "酒鬼酒",
+   "lb": 1,
+   "industry": "白酒Ⅱ",
+   "fb_time": "101827",
+   "zt_stat": "1/1",
+   "turnover": 6.52
+  },
+  {
+   "code": "000530",
+   "name": "冰山冷热",
+   "lb": 1,
+   "industry": "通用设备",
+   "fb_time": "102842",
+   "zt_stat": "1/1",
+   "turnover": 32.93
+  },
+  {
+   "code": "688797",
+   "name": "臻宝科技",
+   "lb": 1,
+   "industry": "半导体",
+   "fb_time": "102953",
+   "zt_stat": "1/1",
+   "turnover": 29.4
+  },
+  {
+   "code": "002811",
+   "name": "郑中设计",
+   "lb": 1,
+   "industry": "装修装饰",
+   "fb_time": "103054",
+   "zt_stat": "3/2",
+   "turnover": 6.98
+  },
+  {
+   "code": "002579",
+   "name": "中京电子",
+   "lb": 1,
+   "industry": "元件",
+   "fb_time": "103124",
+   "zt_stat": "1/1",
+   "turnover": 33.98
+  },
+  {
+   "code": "688203",
+   "name": "海正生材",
+   "lb": 1,
+   "industry": "塑料",
+   "fb_time": "103315",
+   "zt_stat": "1/1",
+   "turnover": 11.2
+  },
+  {
+   "code": "603185",
+   "name": "弘元绿能",
+   "lb": 1,
+   "industry": "光伏设备",
+   "fb_time": "103331",
+   "zt_stat": "1/1",
+   "turnover": 2.5
+  },
+  {
+   "code": "603324",
+   "name": "盛剑科技",
+   "lb": 1,
+   "industry": "环保设备",
+   "fb_time": "104440",
+   "zt_stat": "1/1",
+   "turnover": 14.76
+  },
+  {
+   "code": "603360",
+   "name": "百傲化学",
+   "lb": 3,
+   "industry": "农化制品",
+   "fb_time": "105132",
+   "zt_stat": "3/3",
+   "turnover": 11.88
+  },
+  {
+   "code": "002066",
+   "name": "瑞泰科技",
+   "lb": 1,
+   "industry": "装修建材",
+   "fb_time": "110048",
+   "zt_stat": "1/1",
+   "turnover": 1.67
+  },
+  {
+   "code": "600622",
+   "name": "光大嘉宝",
+   "lb": 1,
+   "industry": "房地产开",
+   "fb_time": "111411",
+   "zt_stat": "1/1",
+   "turnover": 3.76
+  },
+  {
+   "code": "603357",
+   "name": "设计总院",
+   "lb": 2,
+   "industry": "工程咨询",
+   "fb_time": "112429",
    "zt_stat": "2/2",
-   "turnover": 13.8
+   "turnover": 7.79
   },
   {
-   "code": "603179",
-   "name": "新泉股份",
+   "code": "000030",
+   "name": "富奥股份",
    "lb": 1,
    "industry": "汽车零部",
-   "fb_time": "141940",
+   "fb_time": "130006",
    "zt_stat": "1/1",
-   "turnover": 5.25
+   "turnover": 1.15
   },
   {
-   "code": "600933",
-   "name": "爱柯迪",
+   "code": "002570",
+   "name": "贝因美",
    "lb": 1,
-   "industry": "汽车零部",
-   "fb_time": "142132",
+   "industry": "饮料乳品",
+   "fb_time": "130239",
    "zt_stat": "1/1",
-   "turnover": 3.77
+   "turnover": 8.76
+  },
+  {
+   "code": "603027",
+   "name": "千禾味业",
+   "lb": 1,
+   "industry": "调味发酵",
+   "fb_time": "130306",
+   "zt_stat": "1/1",
+   "turnover": 5.7
+  },
+  {
+   "code": "600983",
+   "name": "惠而浦",
+   "lb": 1,
+   "industry": "白色家电",
+   "fb_time": "130505",
+   "zt_stat": "4/2",
+   "turnover": 1.95
+  },
+  {
+   "code": "002612",
+   "name": "朗姿股份",
+   "lb": 1,
+   "industry": "医疗美容",
+   "fb_time": "131021",
+   "zt_stat": "1/1",
+   "turnover": 5.99
+  },
+  {
+   "code": "600185",
+   "name": "珠免集团",
+   "lb": 1,
+   "industry": "旅游零售",
+   "fb_time": "131507",
+   "zt_stat": "1/1",
+   "turnover": 4.24
+  },
+  {
+   "code": "002104",
+   "name": "恒宝股份",
+   "lb": 1,
+   "industry": "通信设备",
+   "fb_time": "132021",
+   "zt_stat": "1/1",
+   "turnover": 21.48
+  },
+  {
+   "code": "600658",
+   "name": "电子城",
+   "lb": 1,
+   "industry": "房地产开",
+   "fb_time": "132645",
+   "zt_stat": "1/1",
+   "turnover": 2.96
   },
   {
    "code": "601579",
    "name": "会稽山",
-   "lb": 3,
+   "lb": 4,
    "industry": "非白酒",
-   "fb_time": "145528",
-   "zt_stat": "3/3",
-   "turnover": 19.78
+   "fb_time": "144741",
+   "zt_stat": "4/4",
+   "turnover": 17.19
   }
  ]
 }
