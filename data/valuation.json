@@ -93,12 +93,12 @@
   {
    "code": "688981",
    "name": "688981",
-   "pe": null,
-   "pe_pct": null,
+   "pe": 119.7,
+   "pe_pct": 58.3,
    "pb": 5.91,
    "pb_pct": 80.4,
-   "avg_pct": 80.4,
-   "state": "高估"
+   "avg_pct": 69.3,
+   "state": "偏高"
   }
  ]
 }
