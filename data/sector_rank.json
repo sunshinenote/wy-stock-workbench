@@ -1,82 +1,82 @@
 [
  {
-  "name": "教育",
-  "pct": 1.73,
-  "leader": "传智教育",
-  "leader_pct": 10.01,
-  "up_count": 9,
-  "down_count": 5
- },
- {
-  "name": "旅游及酒店",
-  "pct": 1.57,
-  "leader": "峨眉山A",
-  "leader_pct": 9.99,
-  "up_count": 20,
-  "down_count": 14
- },
- {
-  "name": "厨卫电器",
-  "pct": 1.57,
-  "leader": "老板电器",
-  "leader_pct": 5.93,
-  "up_count": 8,
+  "name": "小家电",
+  "pct": 4.0,
+  "leader": "欧圣电气",
+  "leader_pct": 11.86,
+  "up_count": 25,
   "down_count": 1
  },
  {
-  "name": "种植业与林业",
-  "pct": 1.34,
-  "leader": "大禹节水",
-  "leader_pct": 7.52,
-  "up_count": 24,
+  "name": "教育",
+  "pct": 3.69,
+  "leader": "*ST开元",
+  "leader_pct": 20.0,
+  "up_count": 13,
+  "down_count": 2
+ },
+ {
+  "name": "厨卫电器",
+  "pct": 3.44,
+  "leader": "老板电器",
+  "leader_pct": 7.6,
+  "up_count": 9,
+  "down_count": 0
+ },
+ {
+  "name": "旅游及酒店",
+  "pct": 2.76,
+  "leader": "曲江文旅",
+  "leader_pct": 10.04,
+  "up_count": 30,
   "down_count": 5
  },
  {
-  "name": "农产品加工",
-  "pct": 1.2,
-  "leader": "百洋股份",
-  "leader_pct": 10.06,
-  "up_count": 27,
-  "down_count": 15
- },
- {
-  "name": "养殖业",
-  "pct": 1.04,
-  "leader": "天山生物",
-  "leader_pct": 20.0,
-  "up_count": 21,
-  "down_count": 14
- },
- {
-  "name": "饮料制造",
-  "pct": 1.0,
-  "leader": "一鸣食品",
-  "leader_pct": 10.02,
-  "up_count": 30,
-  "down_count": 15
- },
- {
   "name": "造纸",
-  "pct": 0.93,
+  "pct": 2.21,
   "leader": "恒丰纸业",
   "leader_pct": 9.99,
-  "up_count": 14,
-  "down_count": 9
+  "up_count": 21,
+  "down_count": 3
  },
  {
-  "name": "电力",
-  "pct": 0.88,
-  "leader": "华电辽能",
-  "leader_pct": 10.04,
-  "up_count": 77,
-  "down_count": 27
+  "name": "影视院线",
+  "pct": 2.16,
+  "leader": "横店影视",
+  "leader_pct": 10.02,
+  "up_count": 18,
+  "down_count": 1
+ },
+ {
+  "name": "零售",
+  "pct": 2.13,
+  "leader": "南宁百货",
+  "leader_pct": 10.11,
+  "up_count": 56,
+  "down_count": 13
+ },
+ {
+  "name": "汽车服务及其他",
+  "pct": 2.06,
+  "leader": "ST中路",
+  "leader_pct": 10.06,
+  "up_count": 20,
+  "down_count": 4
  },
  {
   "name": "食品加工制造",
-  "pct": 0.82,
+  "pct": 1.91,
   "leader": "青岛食品",
   "leader_pct": 10.03,
-  "up_count": 39,
-  "down_count": 24
+  "up_count": 52,
+  "down_count": 12
+ },
+ {
+  "name": "养殖业",
+  "pct": 1.72,
+  "leader": "天山生物",
+  "leader_pct": 20.0,
+  "up_count": 27,
+  "down_count": 9
  }
 ]
