@@ -125,7 +125,7 @@
   {
    "code": "603098",
    "name": "森特股份",
-   "count": 67,
+   "count": 62,
    "dec_count": 0,
    "first_date": "2025-12-29",
    "last_date": "2026-06-11"
@@ -147,20 +147,20 @@
    "last_date": "2026-06-09"
   },
   {
-   "code": "300304",
-   "name": "云意电气",
-   "count": 25,
-   "dec_count": 0,
-   "first_date": "2025-12-17",
-   "last_date": "2026-05-26"
-  },
-  {
    "code": "600763",
    "name": "通策医疗",
    "count": 24,
    "dec_count": 0,
    "first_date": "2026-02-13",
    "last_date": "2026-06-10"
+  },
+  {
+   "code": "300304",
+   "name": "云意电气",
+   "count": 22,
+   "dec_count": 0,
+   "first_date": "2025-12-17",
+   "last_date": "2026-05-26"
   },
   {
    "code": "002832",
@@ -195,28 +195,20 @@
    "last_date": "2026-06-10"
   },
   {
-   "code": "300760",
-   "name": "迈瑞医疗",
-   "count": 16,
-   "dec_count": 0,
-   "first_date": "2025-12-17",
-   "last_date": "2026-06-09"
-  },
-  {
-   "code": "601666",
-   "name": "平煤股份",
-   "count": 16,
-   "dec_count": 0,
-   "first_date": "2026-01-04",
-   "last_date": "2026-01-04"
-  },
-  {
    "code": "600765",
    "name": "中航重机",
    "count": 15,
    "dec_count": 0,
    "first_date": "2026-03-16",
    "last_date": "2026-06-15"
+  },
+  {
+   "code": "300760",
+   "name": "迈瑞医疗",
+   "count": 15,
+   "dec_count": 0,
+   "first_date": "2025-12-17",
+   "last_date": "2026-06-09"
   },
   {
    "code": "600733",
@@ -229,7 +221,7 @@
   {
    "code": "600141",
    "name": "兴发集团",
-   "count": 14,
+   "count": 13,
    "dec_count": 0,
    "first_date": "2026-06-12",
    "last_date": "2026-06-12"
@@ -241,6 +233,14 @@
    "dec_count": 0,
    "first_date": "2026-06-04",
    "last_date": "2026-06-05"
+  },
+  {
+   "code": "601128",
+   "name": "常熟银行",
+   "count": 13,
+   "dec_count": 0,
+   "first_date": "2026-01-15",
+   "last_date": "2026-05-06"
   }
  ],
  "prior_range": "2025-12-15 ~ 2026-06-17"

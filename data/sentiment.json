@@ -1,14 +1,14 @@
 {
  "date": "2026-12-15",
- "zt": 30,
- "dt": 20,
+ "zt": 41,
+ "dt": 31,
  "zb": 27,
- "zb_rate": 47.4,
+ "zb_rate": 39.7,
  "max_lb": 5,
  "lb_dist": [
   {
    "lb": 1,
-   "count": 23
+   "count": 34
   },
   {
    "lb": 2,
@@ -23,12 +23,20 @@
    "count": 1
   }
  ],
- "score": 39,
- "level": "冰点",
- "note": "炸板率偏高，注意分歧；跌停家数较多，情绪走弱",
+ "score": 46,
+ "level": "复苏",
+ "note": "跌停家数较多，情绪走弱",
  "industries": [
   {
    "name": "半导体",
+   "count": 5
+  },
+  {
+   "name": "电机Ⅱ",
+   "count": 4
+  },
+  {
+   "name": "房地产开",
    "count": 3
   },
   {
@@ -36,19 +44,11 @@
    "count": 3
   },
   {
-   "name": "电机Ⅱ",
-   "count": 3
-  },
-  {
    "name": "电力",
    "count": 2
   },
   {
-   "name": "自动化设",
-   "count": 2
-  },
-  {
-   "name": "专用设备",
+   "name": "小家电",
    "count": 2
   }
  ],
@@ -60,7 +60,7 @@
    "industry": "电力",
    "fb_time": "092502",
    "zt_stat": "3/3",
-   "turnover": 2.54
+   "turnover": 2.77
   },
   {
    "code": "001259",
@@ -69,7 +69,7 @@
    "industry": "小家电",
    "fb_time": "093000",
    "zt_stat": "2/2",
-   "turnover": 1.19
+   "turnover": 1.3
   },
   {
    "code": "600376",
@@ -78,7 +78,7 @@
    "industry": "房地产开",
    "fb_time": "093007",
    "zt_stat": "2/2",
-   "turnover": 2.55
+   "turnover": 2.62
   },
   {
    "code": "000572",
@@ -87,7 +87,16 @@
    "industry": "乘用车",
    "fb_time": "093009",
    "zt_stat": "2/2",
-   "turnover": 10.26
+   "turnover": 10.46
+  },
+  {
+   "code": "600712",
+   "name": "南宁百货",
+   "lb": 1,
+   "industry": "一般零售",
+   "fb_time": "093102",
+   "zt_stat": "6/4",
+   "turnover": 19.34
   },
   {
    "code": "600877",
@@ -96,7 +105,7 @@
    "industry": "半导体",
    "fb_time": "093127",
    "zt_stat": "1/1",
-   "turnover": 2.41
+   "turnover": 2.52
   },
   {
    "code": "600375",
@@ -105,7 +114,7 @@
    "industry": "商用车",
    "fb_time": "093130",
    "zt_stat": "1/1",
-   "turnover": 2.3
+   "turnover": 2.5
   },
   {
    "code": "603400",
@@ -114,7 +123,7 @@
    "industry": "通用设备",
    "fb_time": "094210",
    "zt_stat": "1/1",
-   "turnover": 8.55
+   "turnover": 8.84
   },
   {
    "code": "603119",
@@ -123,7 +132,7 @@
    "industry": "汽车零部",
    "fb_time": "094232",
    "zt_stat": "1/1",
-   "turnover": 4.59
+   "turnover": 4.83
   },
   {
    "code": "300278",
@@ -132,7 +141,7 @@
    "industry": "自动化设",
    "fb_time": "094351",
    "zt_stat": "1/1",
-   "turnover": 8.61
+   "turnover": 9.01
   },
   {
    "code": "002480",
@@ -141,7 +150,7 @@
    "industry": "电力",
    "fb_time": "094442",
    "zt_stat": "1/1",
-   "turnover": 3.68
+   "turnover": 4.45
   },
   {
    "code": "003021",
@@ -150,7 +159,7 @@
    "industry": "电机Ⅱ",
    "fb_time": "094448",
    "zt_stat": "1/1",
-   "turnover": 4.15
+   "turnover": 4.37
   },
   {
    "code": "002031",
@@ -159,7 +168,7 @@
    "industry": "专用设备",
    "fb_time": "094554",
    "zt_stat": "1/1",
-   "turnover": 9.38
+   "turnover": 9.89
   },
   {
    "code": "603637",
@@ -168,7 +177,7 @@
    "industry": "专业工程",
    "fb_time": "095022",
    "zt_stat": "1/1",
-   "turnover": 4.74
+   "turnover": 4.83
   },
   {
    "code": "002058",
@@ -177,7 +186,16 @@
    "industry": "电池",
    "fb_time": "095445",
    "zt_stat": "1/1",
-   "turnover": 9.92
+   "turnover": 10.78
+  },
+  {
+   "code": "600403",
+   "name": "大有能源",
+   "lb": 1,
+   "industry": "煤炭开采",
+   "fb_time": "095502",
+   "zt_stat": "1/1",
+   "turnover": 5.41
   },
   {
    "code": "002674",
@@ -186,7 +204,7 @@
    "industry": "纺织制造",
    "fb_time": "095724",
    "zt_stat": "1/1",
-   "turnover": 4.36
+   "turnover": 4.45
   },
   {
    "code": "600903",
@@ -195,7 +213,7 @@
    "industry": "燃气Ⅱ",
    "fb_time": "095851",
    "zt_stat": "1/1",
-   "turnover": 3.36
+   "turnover": 3.67
   },
   {
    "code": "600854",
@@ -204,7 +222,7 @@
    "industry": "白色家电",
    "fb_time": "100033",
    "zt_stat": "1/1",
-   "turnover": 6.91
+   "turnover": 7.77
   },
   {
    "code": "301513",
@@ -213,7 +231,7 @@
    "industry": "电池",
    "fb_time": "100051",
    "zt_stat": "1/1",
-   "turnover": 36.89
+   "turnover": 37.77
   },
   {
    "code": "603200",
@@ -222,7 +240,7 @@
    "industry": "环境治理",
    "fb_time": "100558",
    "zt_stat": "1/1",
-   "turnover": 7.75
+   "turnover": 8.84
   },
   {
    "code": "000593",
@@ -231,7 +249,7 @@
    "industry": "燃气Ⅱ",
    "fb_time": "100642",
    "zt_stat": "1/1",
-   "turnover": 5.8
+   "turnover": 5.94
   },
   {
    "code": "603203",
@@ -240,7 +258,7 @@
    "industry": "自动化设",
    "fb_time": "100806",
    "zt_stat": "5/3",
-   "turnover": 8.03
+   "turnover": 8.51
   },
   {
    "code": "600171",
@@ -249,7 +267,7 @@
    "industry": "半导体",
    "fb_time": "100905",
    "zt_stat": "1/1",
-   "turnover": 6.85
+   "turnover": 7.36
   },
   {
    "code": "001212",
@@ -258,7 +276,16 @@
    "industry": "装修建材",
    "fb_time": "101206",
    "zt_stat": "5/3",
-   "turnover": 10.43
+   "turnover": 11.25
+  },
+  {
+   "code": "600658",
+   "name": "电子城",
+   "lb": 1,
+   "industry": "房地产开",
+   "fb_time": "101732",
+   "zt_stat": "4/3",
+   "turnover": 10.26
   },
   {
    "code": "000559",
@@ -267,7 +294,7 @@
    "industry": "汽车零部",
    "fb_time": "102554",
    "zt_stat": "1/1",
-   "turnover": 4.59
+   "turnover": 4.75
   },
   {
    "code": "002077",
@@ -276,7 +303,7 @@
    "industry": "半导体",
    "fb_time": "102727",
    "zt_stat": "1/1",
-   "turnover": 9.52
+   "turnover": 10.26
   },
   {
    "code": "603135",
@@ -285,7 +312,16 @@
    "industry": "专用设备",
    "fb_time": "103400",
    "zt_stat": "1/1",
-   "turnover": 3.41
+   "turnover": 3.54
+  },
+  {
+   "code": "605488",
+   "name": "福莱新材",
+   "lb": 1,
+   "industry": "塑料",
+   "fb_time": "103945",
+   "zt_stat": "1/1",
+   "turnover": 14.92
   },
   {
    "code": "603926",
@@ -294,7 +330,7 @@
    "industry": "汽车零部",
    "fb_time": "104706",
    "zt_stat": "1/1",
-   "turnover": 4.66
+   "turnover": 4.96
   },
   {
    "code": "603370",
@@ -303,7 +339,7 @@
    "industry": "电机Ⅱ",
    "fb_time": "104800",
    "zt_stat": "5/5",
-   "turnover": 23.88
+   "turnover": 33.36
   },
   {
    "code": "002576",
@@ -312,7 +348,7 @@
    "industry": "电机Ⅱ",
    "fb_time": "104839",
    "zt_stat": "1/1",
-   "turnover": 7.6
+   "turnover": 8.56
   },
   {
    "code": "002364",
@@ -321,7 +357,70 @@
    "industry": "其他电源",
    "fb_time": "111924",
    "zt_stat": "2/2",
-   "turnover": 13.86
+   "turnover": 14.41
+  },
+  {
+   "code": "002133",
+   "name": "广宇集团",
+   "lb": 1,
+   "industry": "房地产开",
+   "fb_time": "130027",
+   "zt_stat": "1/1",
+   "turnover": 3.54
+  },
+  {
+   "code": "301502",
+   "name": "华阳智能",
+   "lb": 1,
+   "industry": "电机Ⅱ",
+   "fb_time": "130612",
+   "zt_stat": "1/1",
+   "turnover": 27.86
+  },
+  {
+   "code": "601127",
+   "name": "赛力斯",
+   "lb": 1,
+   "industry": "乘用车",
+   "fb_time": "130924",
+   "zt_stat": "1/1",
+   "turnover": 3.6
+  },
+  {
+   "code": "605555",
+   "name": "德昌股份",
+   "lb": 1,
+   "industry": "小家电",
+   "fb_time": "131258",
+   "zt_stat": "1/1",
+   "turnover": 2.11
+  },
+  {
+   "code": "603316",
+   "name": "诚邦股份",
+   "lb": 1,
+   "industry": "半导体",
+   "fb_time": "134540",
+   "zt_stat": "6/4",
+   "turnover": 15.77
+  },
+  {
+   "code": "000890",
+   "name": "法尔胜",
+   "lb": 1,
+   "industry": "环保设备",
+   "fb_time": "134615",
+   "zt_stat": "1/1",
+   "turnover": 20.31
+  },
+  {
+   "code": "600641",
+   "name": "先导基电",
+   "lb": 1,
+   "industry": "半导体",
+   "fb_time": "135353",
+   "zt_stat": "1/1",
+   "turnover": 10.69
   }
  ]
 }

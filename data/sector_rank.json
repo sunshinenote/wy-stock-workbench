@@ -1,15 +1,15 @@
 [
  {
   "name": "电机",
-  "pct": 2.86,
+  "pct": 3.42,
   "leader": "华阳智能",
-  "leader_pct": 13.87,
-  "up_count": 22,
-  "down_count": 4
+  "leader_pct": 20.01,
+  "up_count": 24,
+  "down_count": 2
  },
  {
   "name": "燃气",
-  "pct": 2.37,
+  "pct": 2.59,
   "leader": "德龙汇能",
   "leader_pct": 10.02,
   "up_count": 24,
@@ -17,66 +17,66 @@
  },
  {
   "name": "自动化设备",
-  "pct": 1.35,
+  "pct": 2.11,
   "leader": "华昌达",
   "leader_pct": 20.06,
-  "up_count": 62,
-  "down_count": 40
+  "up_count": 81,
+  "down_count": 21
  },
  {
   "name": "电池",
-  "pct": 1.07,
+  "pct": 1.75,
   "leader": "尚水智能",
   "leader_pct": 20.0,
-  "up_count": 65,
-  "down_count": 40
- },
- {
-  "name": "汽车整车",
-  "pct": 0.75,
-  "leader": "汉马科技",
-  "leader_pct": 10.11,
-  "up_count": 9,
-  "down_count": 14
- },
- {
-  "name": "汽车零部件",
-  "pct": 0.52,
-  "leader": "纳百川",
-  "leader_pct": 11.9,
-  "up_count": 143,
-  "down_count": 125
+  "up_count": 88,
+  "down_count": 17
  },
  {
   "name": "半导体",
-  "pct": 0.5,
+  "pct": 1.74,
   "leader": "台基股份",
-  "leader_pct": 11.34,
-  "up_count": 117,
-  "down_count": 72
+  "leader_pct": 10.84,
+  "up_count": 156,
+  "down_count": 32
+ },
+ {
+  "name": "汽车整车",
+  "pct": 1.32,
+  "leader": "汉马科技",
+  "leader_pct": 10.11,
+  "up_count": 11,
+  "down_count": 11
+ },
+ {
+  "name": "电子化学品",
+  "pct": 1.24,
+  "leader": "菲沃泰",
+  "leader_pct": 5.44,
+  "up_count": 37,
+  "down_count": 7
+ },
+ {
+  "name": "汽车零部件",
+  "pct": 1.06,
+  "leader": "纳百川",
+  "leader_pct": 15.01,
+  "up_count": 183,
+  "down_count": 86
  },
  {
   "name": "煤炭开采加工",
-  "pct": 0.21,
+  "pct": 0.76,
   "leader": "大有能源",
-  "leader_pct": 7.59,
-  "up_count": 15,
-  "down_count": 15
+  "leader_pct": 10.0,
+  "up_count": 23,
+  "down_count": 10
  },
  {
-  "name": "公路铁路运输",
-  "pct": 0.19,
-  "leader": "福建高速",
-  "leader_pct": 3.07,
-  "up_count": 17,
-  "down_count": 12
- },
- {
-  "name": "贵金属",
-  "pct": 0.18,
-  "leader": "湖南黄金",
-  "leader_pct": 1.68,
-  "up_count": 9,
-  "down_count": 5
+  "name": "汽车服务及其他",
+  "pct": 0.68,
+  "leader": "春风动力",
+  "leader_pct": 7.95,
+  "up_count": 12,
+  "down_count": 14
  }
 ]
