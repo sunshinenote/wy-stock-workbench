@@ -1,82 +1,82 @@
 [
  {
-  "name": "小家电",
-  "pct": 4.0,
-  "leader": "欧圣电气",
-  "leader_pct": 11.86,
-  "up_count": 25,
-  "down_count": 1
- },
- {
-  "name": "教育",
-  "pct": 3.69,
-  "leader": "*ST开元",
-  "leader_pct": 20.0,
-  "up_count": 13,
-  "down_count": 2
- },
- {
-  "name": "厨卫电器",
-  "pct": 3.44,
-  "leader": "老板电器",
-  "leader_pct": 7.6,
-  "up_count": 9,
-  "down_count": 0
- },
- {
-  "name": "旅游及酒店",
-  "pct": 2.76,
-  "leader": "曲江文旅",
-  "leader_pct": 10.04,
-  "up_count": 30,
-  "down_count": 5
- },
- {
-  "name": "造纸",
-  "pct": 2.21,
-  "leader": "恒丰纸业",
-  "leader_pct": 9.99,
-  "up_count": 21,
-  "down_count": 3
- },
- {
-  "name": "影视院线",
-  "pct": 2.16,
-  "leader": "横店影视",
-  "leader_pct": 10.02,
-  "up_count": 18,
-  "down_count": 1
- },
- {
-  "name": "零售",
-  "pct": 2.13,
-  "leader": "南宁百货",
-  "leader_pct": 10.11,
-  "up_count": 56,
-  "down_count": 13
- },
- {
-  "name": "汽车服务及其他",
-  "pct": 2.06,
-  "leader": "ST中路",
-  "leader_pct": 10.06,
-  "up_count": 20,
+  "name": "电机",
+  "pct": 2.86,
+  "leader": "华阳智能",
+  "leader_pct": 13.87,
+  "up_count": 22,
   "down_count": 4
  },
  {
-  "name": "食品加工制造",
-  "pct": 1.91,
-  "leader": "青岛食品",
-  "leader_pct": 10.03,
-  "up_count": 52,
+  "name": "燃气",
+  "pct": 2.37,
+  "leader": "德龙汇能",
+  "leader_pct": 10.02,
+  "up_count": 24,
+  "down_count": 3
+ },
+ {
+  "name": "自动化设备",
+  "pct": 1.35,
+  "leader": "华昌达",
+  "leader_pct": 20.06,
+  "up_count": 62,
+  "down_count": 40
+ },
+ {
+  "name": "电池",
+  "pct": 1.07,
+  "leader": "尚水智能",
+  "leader_pct": 20.0,
+  "up_count": 65,
+  "down_count": 40
+ },
+ {
+  "name": "汽车整车",
+  "pct": 0.75,
+  "leader": "汉马科技",
+  "leader_pct": 10.11,
+  "up_count": 9,
+  "down_count": 14
+ },
+ {
+  "name": "汽车零部件",
+  "pct": 0.52,
+  "leader": "纳百川",
+  "leader_pct": 11.9,
+  "up_count": 143,
+  "down_count": 125
+ },
+ {
+  "name": "半导体",
+  "pct": 0.5,
+  "leader": "台基股份",
+  "leader_pct": 11.34,
+  "up_count": 117,
+  "down_count": 72
+ },
+ {
+  "name": "煤炭开采加工",
+  "pct": 0.21,
+  "leader": "大有能源",
+  "leader_pct": 7.59,
+  "up_count": 15,
+  "down_count": 15
+ },
+ {
+  "name": "公路铁路运输",
+  "pct": 0.19,
+  "leader": "福建高速",
+  "leader_pct": 3.07,
+  "up_count": 17,
   "down_count": 12
  },
  {
-  "name": "养殖业",
-  "pct": 1.72,
-  "leader": "天山生物",
-  "leader_pct": 20.0,
-  "up_count": 27,
-  "down_count": 9
+  "name": "贵金属",
+  "pct": 0.18,
+  "leader": "湖南黄金",
+  "leader_pct": 1.68,
+  "up_count": 9,
+  "down_count": 5
  }
 ]

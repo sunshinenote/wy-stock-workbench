@@ -19,10 +19,10 @@
   {
    "code": "920168",
    "name": "通宝光电",
-   "count": 41,
+   "count": 42,
    "dec_count": 0,
    "first_date": "2026-07-23",
-   "last_date": "2026-12-09"
+   "last_date": "2026-12-11"
   },
   {
    "code": "603098",
@@ -31,14 +31,6 @@
    "dec_count": 0,
    "first_date": "2025-12-29",
    "last_date": "2026-12-04"
-  },
-  {
-   "code": "002096",
-   "name": "易普力",
-   "count": 39,
-   "dec_count": 0,
-   "first_date": "2026-06-12",
-   "last_date": "2026-11-27"
   },
   {
    "code": "600165",
@@ -51,7 +43,7 @@
   {
    "code": "002637",
    "name": "赞宇科技",
-   "count": 36,
+   "count": 34,
    "dec_count": 0,
    "first_date": "2026-03-19",
    "last_date": "2026-09-18"
@@ -73,6 +65,14 @@
    "last_date": "2026-12-02"
   },
   {
+   "code": "002096",
+   "name": "易普力",
+   "count": 30,
+   "dec_count": 0,
+   "first_date": "2026-06-12",
+   "last_date": "2026-11-27"
+  },
+  {
    "code": "601005",
    "name": "重庆钢铁",
    "count": 30,
@@ -89,20 +89,20 @@
    "last_date": "2026-12-11"
   },
   {
+   "code": "300685",
+   "name": "艾德生物",
+   "count": 26,
+   "dec_count": 0,
+   "first_date": "2026-09-17",
+   "last_date": "2026-12-11"
+  },
+  {
    "code": "301429",
    "name": "森泰股份",
    "count": 26,
    "dec_count": 0,
    "first_date": "2026-06-08",
    "last_date": "2026-09-21"
-  },
-  {
-   "code": "002601",
-   "name": "龙佰集团",
-   "count": 26,
-   "dec_count": 0,
-   "first_date": "2026-06-08",
-   "last_date": "2026-07-28"
   },
   {
    "code": "301533",
@@ -113,19 +113,19 @@
    "last_date": "2026-09-11"
   },
   {
-   "code": "300685",
-   "name": "艾德生物",
+   "code": "002601",
+   "name": "龙佰集团",
    "count": 23,
    "dec_count": 0,
-   "first_date": "2026-09-17",
-   "last_date": "2026-12-10"
+   "first_date": "2026-06-08",
+   "last_date": "2026-07-28"
   }
  ],
  "prior": [
   {
    "code": "603098",
    "name": "森特股份",
-   "count": 65,
+   "count": 67,
    "dec_count": 0,
    "first_date": "2025-12-29",
    "last_date": "2026-06-11"
@@ -136,7 +136,7 @@
    "count": 41,
    "dec_count": 0,
    "first_date": "2026-03-19",
-   "last_date": "2026-05-29"
+   "last_date": "2026-06-17"
   },
   {
    "code": "600328",
@@ -155,28 +155,20 @@
    "last_date": "2026-05-26"
   },
   {
-   "code": "002832",
-   "name": "比音勒芬",
-   "count": 22,
-   "dec_count": 0,
-   "first_date": "2026-03-06",
-   "last_date": "2026-06-04"
-  },
-  {
    "code": "600763",
    "name": "通策医疗",
-   "count": 19,
+   "count": 24,
    "dec_count": 0,
    "first_date": "2026-02-13",
    "last_date": "2026-06-10"
   },
   {
-   "code": "300760",
-   "name": "迈瑞医疗",
-   "count": 18,
+   "code": "002832",
+   "name": "比音勒芬",
+   "count": 21,
    "dec_count": 0,
-   "first_date": "2025-12-12",
-   "last_date": "2026-06-09"
+   "first_date": "2026-03-06",
+   "last_date": "2026-06-04"
   },
   {
    "code": "600873",
@@ -187,12 +179,28 @@
    "last_date": "2026-04-30"
   },
   {
+   "code": "603031",
+   "name": "安孚科技",
+   "count": 17,
+   "dec_count": 0,
+   "first_date": "2026-03-17",
+   "last_date": "2026-06-16"
+  },
+  {
    "code": "002517",
    "name": "恺英网络",
-   "count": 17,
+   "count": 16,
    "dec_count": 0,
    "first_date": "2026-06-10",
    "last_date": "2026-06-10"
+  },
+  {
+   "code": "300760",
+   "name": "迈瑞医疗",
+   "count": 16,
+   "dec_count": 0,
+   "first_date": "2025-12-17",
+   "last_date": "2026-06-09"
   },
   {
    "code": "601666",
@@ -203,20 +211,20 @@
    "last_date": "2026-01-04"
   },
   {
-   "code": "300190",
-   "name": "维尔利",
+   "code": "600765",
+   "name": "中航重机",
    "count": 15,
    "dec_count": 0,
-   "first_date": "2025-12-15",
-   "last_date": "2026-04-08"
+   "first_date": "2026-03-16",
+   "last_date": "2026-06-15"
   },
   {
-   "code": "603299",
-   "name": "苏盐井神",
+   "code": "600733",
+   "name": "北汽蓝谷",
    "count": 15,
    "dec_count": 0,
-   "first_date": "2025-12-12",
-   "last_date": "2026-01-05"
+   "first_date": "2026-01-27",
+   "last_date": "2026-01-30"
   },
   {
    "code": "600141",
@@ -224,14 +232,6 @@
    "count": 14,
    "dec_count": 0,
    "first_date": "2026-06-12",
-   "last_date": "2026-06-12"
-  },
-  {
-   "code": "603031",
-   "name": "安孚科技",
-   "count": 13,
-   "dec_count": 0,
-   "first_date": "2026-03-17",
    "last_date": "2026-06-12"
   },
   {
@@ -243,5 +243,5 @@
    "last_date": "2026-06-05"
   }
  ],
- "prior_range": "2025-12-12 ~ 2026-06-14"
+ "prior_range": "2025-12-15 ~ 2026-06-17"
 }
