@@ -1,82 +1,82 @@
 [
  {
-  "name": "电机",
-  "pct": 3.42,
-  "leader": "华阳智能",
-  "leader_pct": 20.01,
-  "up_count": 24,
-  "down_count": 2
- },
- {
-  "name": "燃气",
-  "pct": 2.59,
-  "leader": "德龙汇能",
-  "leader_pct": 10.02,
-  "up_count": 24,
-  "down_count": 3
- },
- {
-  "name": "自动化设备",
-  "pct": 2.11,
-  "leader": "华昌达",
-  "leader_pct": 20.06,
-  "up_count": 81,
-  "down_count": 21
- },
- {
-  "name": "电池",
-  "pct": 1.75,
-  "leader": "尚水智能",
-  "leader_pct": 20.0,
-  "up_count": 88,
-  "down_count": 17
+  "name": "能源金属",
+  "pct": 1.94,
+  "leader": "永杉锂业",
+  "leader_pct": 10.04,
+  "up_count": 12,
+  "down_count": 1
  },
  {
   "name": "半导体",
-  "pct": 1.74,
-  "leader": "台基股份",
-  "leader_pct": 10.84,
-  "up_count": 156,
-  "down_count": 32
+  "pct": 1.11,
+  "leader": "矽电股份",
+  "leader_pct": 11.67,
+  "up_count": 130,
+  "down_count": 57
  },
  {
-  "name": "汽车整车",
-  "pct": 1.32,
-  "leader": "汉马科技",
-  "leader_pct": 10.11,
-  "up_count": 11,
-  "down_count": 11
+  "name": "自动化设备",
+  "pct": 1.01,
+  "leader": "睿能科技",
+  "leader_pct": 9.98,
+  "up_count": 55,
+  "down_count": 45
+ },
+ {
+  "name": "消费电子",
+  "pct": 0.87,
+  "leader": "国光电器",
+  "leader_pct": 9.98,
+  "up_count": 48,
+  "down_count": 45
+ },
+ {
+  "name": "电池",
+  "pct": 0.83,
+  "leader": "紫竹高科",
+  "leader_pct": 7.49,
+  "up_count": 64,
+  "down_count": 39
+ },
+ {
+  "name": "小金属",
+  "pct": 0.73,
+  "leader": "宝武镁业",
+  "leader_pct": 7.22,
+  "up_count": 16,
+  "down_count": 12
  },
  {
   "name": "电子化学品",
-  "pct": 1.24,
-  "leader": "菲沃泰",
-  "leader_pct": 5.44,
-  "up_count": 37,
-  "down_count": 7
- },
- {
-  "name": "汽车零部件",
-  "pct": 1.06,
-  "leader": "纳百川",
-  "leader_pct": 15.01,
-  "up_count": 183,
-  "down_count": 86
+  "pct": 0.67,
+  "leader": "鸿富诚",
+  "leader_pct": 3.48,
+  "up_count": 28,
+  "down_count": 16
  },
  {
   "name": "煤炭开采加工",
-  "pct": 0.76,
-  "leader": "大有能源",
-  "leader_pct": 10.0,
-  "up_count": 23,
-  "down_count": 10
+  "pct": 0.54,
+  "leader": "晋控煤业",
+  "leader_pct": 5.26,
+  "up_count": 22,
+  "down_count": 12
  },
  {
-  "name": "汽车服务及其他",
-  "pct": 0.68,
-  "leader": "春风动力",
-  "leader_pct": 7.95,
-  "up_count": 12,
-  "down_count": 14
+  "name": "元件",
+  "pct": 0.39,
+  "leader": "超声电子",
+  "leader_pct": 5.15,
+  "up_count": 28,
+  "down_count": 31
+ },
+ {
+  "name": "通信设备",
+  "pct": 0.36,
+  "leader": "兆龙互连",
+  "leader_pct": 5.85,
+  "up_count": 38,
+  "down_count": 54
  }
 ]
