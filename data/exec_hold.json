@@ -3,10 +3,10 @@
   {
    "code": "002146",
    "name": "荣盛发展",
-   "count": 51,
+   "count": 52,
    "dec_count": 0,
    "first_date": "2026-06-30",
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-16"
   },
   {
    "code": "301089",
@@ -19,10 +19,10 @@
   {
    "code": "920168",
    "name": "通宝光电",
-   "count": 43,
+   "count": 44,
    "dec_count": 0,
    "first_date": "2026-07-23",
-   "last_date": "2026-12-14"
+   "last_date": "2026-12-15"
   },
   {
    "code": "603098",
@@ -43,10 +43,10 @@
   {
    "code": "300685",
    "name": "艾德生物",
-   "count": 32,
+   "count": 35,
    "dec_count": 0,
    "first_date": "2026-09-17",
-   "last_date": "2026-12-15"
+   "last_date": "2026-12-16"
   },
   {
    "code": "002568",
@@ -57,20 +57,20 @@
    "last_date": "2026-09-04"
   },
   {
+   "code": "601005",
+   "name": "重庆钢铁",
+   "count": 31,
+   "dec_count": 0,
+   "first_date": "2026-07-01",
+   "last_date": "2026-12-16"
+  },
+  {
    "code": "601717",
    "name": "中创智领",
    "count": 30,
    "dec_count": 0,
    "first_date": "2026-07-17",
    "last_date": "2026-12-02"
-  },
-  {
-   "code": "601005",
-   "name": "重庆钢铁",
-   "count": 30,
-   "dec_count": 0,
-   "first_date": "2026-07-01",
-   "last_date": "2026-11-23"
   },
   {
    "code": "601615",
@@ -243,5 +243,5 @@
    "last_date": "2026-06-05"
   }
  ],
- "prior_range": "2025-12-16 ~ 2026-06-18"
+ "prior_range": "2025-12-17 ~ 2026-06-19"
 }
