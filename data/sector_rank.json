@@ -1,82 +1,82 @@
 [
  {
-  "name": "消费电子",
-  "pct": 2.46,
-  "leader": "慧为智能",
-  "leader_pct": 30.0,
-  "up_count": 77,
-  "down_count": 18
+  "name": "旅游及酒店",
+  "pct": 1.81,
+  "leader": "凯撒旅业",
+  "leader_pct": 10.1,
+  "up_count": 31,
+  "down_count": 4
  },
  {
-  "name": "通信设备",
-  "pct": 1.76,
-  "leader": "广和通",
-  "leader_pct": 19.99,
-  "up_count": 68,
-  "down_count": 24
- },
- {
-  "name": "软件开发",
-  "pct": 1.56,
-  "leader": "思特奇",
-  "leader_pct": 20.0,
-  "up_count": 103,
-  "down_count": 33
- },
- {
-  "name": "贵金属",
-  "pct": 1.48,
-  "leader": "招金黄金",
-  "leader_pct": 3.06,
+  "name": "机场航运",
+  "pct": 1.22,
+  "leader": "海南机场",
+  "leader_pct": 3.88,
   "up_count": 12,
-  "down_count": 2
+  "down_count": 1
  },
  {
-  "name": "计算机设备",
-  "pct": 1.43,
-  "leader": "电科网安",
-  "leader_pct": 10.02,
-  "up_count": 66,
-  "down_count": 16
- },
- {
-  "name": "医疗服务",
-  "pct": 1.42,
-  "leader": "诺禾致源",
-  "leader_pct": 15.06,
-  "up_count": 42,
-  "down_count": 11
- },
- {
-  "name": "金属新材料",
-  "pct": 1.38,
-  "leader": "正海磁材",
-  "leader_pct": 10.68,
-  "up_count": 28,
+  "name": "公路铁路运输",
+  "pct": 1.17,
+  "leader": "海汽集团",
+  "leader_pct": 9.99,
+  "up_count": 23,
   "down_count": 6
  },
  {
-  "name": "电机",
-  "pct": 1.22,
-  "leader": "鸣志电器",
-  "leader_pct": 10.01,
-  "up_count": 18,
-  "down_count": 8
- },
- {
-  "name": "通信服务",
-  "pct": 1.1,
-  "leader": "线上线下",
-  "leader_pct": 12.16,
+  "name": "港口航运",
+  "pct": 1.12,
+  "leader": "海峡股份",
+  "leader_pct": 10.06,
   "up_count": 27,
-  "down_count": 15
+  "down_count": 7
  },
  {
-  "name": "军工电子",
-  "pct": 1.07,
-  "leader": "天奥电子",
-  "leader_pct": 9.99,
-  "up_count": 45,
-  "down_count": 14
+  "name": "燃气",
+  "pct": 1.09,
+  "leader": "贵州燃气",
+  "leader_pct": 5.96,
+  "up_count": 23,
+  "down_count": 4
+ },
+ {
+  "name": "电力",
+  "pct": 1.02,
+  "leader": "梅雁吉祥",
+  "leader_pct": 10.17,
+  "up_count": 78,
+  "down_count": 25
+ },
+ {
+  "name": "环保设备",
+  "pct": 0.7,
+  "leader": "中创环保",
+  "leader_pct": 20.03,
+  "up_count": 7,
+  "down_count": 20
+ },
+ {
+  "name": "中药",
+  "pct": 0.41,
+  "leader": "陇神戎发",
+  "leader_pct": 3.63,
+  "up_count": 41,
+  "down_count": 23
+ },
+ {
+  "name": "油气开采及服务",
+  "pct": 0.34,
+  "leader": "博迈科",
+  "leader_pct": 3.11,
+  "up_count": 8,
+  "down_count": 6
+ },
+ {
+  "name": "农化制品",
+  "pct": 0.33,
+  "leader": "百傲化学",
+  "leader_pct": 10.05,
+  "up_count": 29,
+  "down_count": 27
  }
 ]
