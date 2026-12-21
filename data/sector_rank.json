@@ -1,82 +1,82 @@
 [
  {
-  "name": "旅游及酒店",
-  "pct": 1.81,
-  "leader": "凯撒旅业",
-  "leader_pct": 10.1,
-  "up_count": 31,
-  "down_count": 4
+  "name": "软件开发",
+  "pct": 6.93,
+  "leader": "高伟达",
+  "leader_pct": 20.04,
+  "up_count": 139,
+  "down_count": 0
  },
  {
-  "name": "机场航运",
-  "pct": 1.22,
-  "leader": "海南机场",
-  "leader_pct": 3.88,
-  "up_count": 12,
+  "name": "影视院线",
+  "pct": 5.43,
+  "leader": "ST华谊",
+  "leader_pct": 19.78,
+  "up_count": 20,
+  "down_count": 0
+ },
+ {
+  "name": "医疗服务",
+  "pct": 4.83,
+  "leader": "皓元医药",
+  "leader_pct": 20.0,
+  "up_count": 56,
+  "down_count": 0
+ },
+ {
+  "name": "IT服务",
+  "pct": 4.66,
+  "leader": "国子软件",
+  "leader_pct": 22.91,
+  "up_count": 123,
+  "down_count": 6
+ },
+ {
+  "name": "文化传媒",
+  "pct": 4.24,
+  "leader": "元隆雅图",
+  "leader_pct": 10.04,
+  "up_count": 79,
+  "down_count": 6
+ },
+ {
+  "name": "计算机设备",
+  "pct": 4.13,
+  "leader": "三未信安",
+  "leader_pct": 20.0,
+  "up_count": 81,
+  "down_count": 2
+ },
+ {
+  "name": "军工电子",
+  "pct": 4.05,
+  "leader": "航天南湖",
+  "leader_pct": 13.98,
+  "up_count": 59,
   "down_count": 1
  },
  {
-  "name": "公路铁路运输",
-  "pct": 1.17,
-  "leader": "海汽集团",
-  "leader_pct": 9.99,
-  "up_count": 23,
+  "name": "军工装备",
+  "pct": 3.73,
+  "leader": "三角防务",
+  "leader_pct": 13.02,
+  "up_count": 76,
   "down_count": 6
  },
  {
-  "name": "港口航运",
-  "pct": 1.12,
-  "leader": "海峡股份",
-  "leader_pct": 10.06,
-  "up_count": 27,
-  "down_count": 7
- },
- {
-  "name": "燃气",
-  "pct": 1.09,
-  "leader": "贵州燃气",
-  "leader_pct": 5.96,
-  "up_count": 23,
-  "down_count": 4
- },
- {
-  "name": "电力",
-  "pct": 1.02,
-  "leader": "梅雁吉祥",
-  "leader_pct": 10.17,
-  "up_count": 78,
-  "down_count": 25
- },
- {
-  "name": "环保设备",
-  "pct": 0.7,
-  "leader": "中创环保",
+  "name": "通信服务",
+  "pct": 3.33,
+  "leader": "南凌科技",
   "leader_pct": 20.03,
-  "up_count": 7,
-  "down_count": 20
+  "up_count": 40,
+  "down_count": 3
  },
  {
-  "name": "中药",
-  "pct": 0.41,
-  "leader": "陇神戎发",
-  "leader_pct": 3.63,
-  "up_count": 41,
-  "down_count": 23
- },
- {
-  "name": "油气开采及服务",
-  "pct": 0.34,
-  "leader": "博迈科",
-  "leader_pct": 3.11,
-  "up_count": 8,
-  "down_count": 6
- },
- {
-  "name": "农化制品",
-  "pct": 0.33,
-  "leader": "百傲化学",
-  "leader_pct": 10.05,
-  "up_count": 29,
-  "down_count": 27
+  "name": "游戏",
+  "pct": 3.13,
+  "leader": "盛天网络",
+  "leader_pct": 7.02,
+  "up_count": 22,
+  "down_count": 1
  }
 ]
