@@ -1,82 +1,82 @@
 [
  {
-  "name": "白酒",
-  "pct": 1.73,
-  "leader": "皇台酒业",
-  "leader_pct": 7.48,
-  "up_count": 16,
-  "down_count": 3
- },
- {
-  "name": "食品加工制造",
-  "pct": 1.37,
-  "leader": "来伊份",
-  "leader_pct": 10.01,
-  "up_count": 46,
-  "down_count": 20
- },
- {
   "name": "银行",
-  "pct": 1.12,
-  "leader": "中信银行",
-  "leader_pct": 3.28,
-  "up_count": 38,
-  "down_count": 2
+  "pct": 1.18,
+  "leader": "长沙银行",
+  "leader_pct": 2.77,
+  "up_count": 40,
+  "down_count": 0
  },
  {
   "name": "保险",
-  "pct": 0.5,
-  "leader": "中国平安",
-  "leader_pct": 0.84,
+  "pct": 1.12,
+  "leader": "中国人保",
+  "leader_pct": 2.85,
   "up_count": 5,
   "down_count": 0
  },
  {
   "name": "港口航运",
-  "pct": 0.5,
-  "leader": "海峡股份",
-  "leader_pct": 6.23,
-  "up_count": 19,
-  "down_count": 14
- },
- {
-  "name": "饮料制造",
-  "pct": 0.32,
-  "leader": "一鸣食品",
-  "leader_pct": 9.98,
-  "up_count": 21,
-  "down_count": 23
- },
- {
-  "name": "农化制品",
-  "pct": 0.31,
-  "leader": "红四方",
-  "leader_pct": 10.01,
-  "up_count": 26,
-  "down_count": 34
- },
- {
-  "name": "机场航运",
-  "pct": 0.17,
-  "leader": "上海机场",
-  "leader_pct": 1.1,
-  "up_count": 8,
-  "down_count": 5
+  "pct": 0.05,
+  "leader": "宁波港",
+  "leader_pct": 4.01,
+  "up_count": 18,
+  "down_count": 17
  },
  {
   "name": "公路铁路运输",
-  "pct": -0.03,
-  "leader": "海汽集团",
-  "leader_pct": 10.04,
-  "up_count": 15,
-  "down_count": 16
+  "pct": -0.02,
+  "leader": "皖通高速",
+  "leader_pct": 2.77,
+  "up_count": 20,
+  "down_count": 10
  },
  {
-  "name": "种植业与林业",
-  "pct": -0.11,
-  "leader": "福建金森",
-  "leader_pct": 3.71,
-  "up_count": 11,
-  "down_count": 16
+  "name": "油气开采及服务",
+  "pct": -0.2,
+  "leader": "海油工程",
+  "leader_pct": 4.23,
+  "up_count": 9,
+  "down_count": 10
+ },
+ {
+  "name": "物流",
+  "pct": -0.78,
+  "leader": "东方嘉盛",
+  "leader_pct": 9.99,
+  "up_count": 14,
+  "down_count": 34
+ },
+ {
+  "name": "工程机械",
+  "pct": -0.92,
+  "leader": "五新智能",
+  "leader_pct": 4.29,
+  "up_count": 12,
+  "down_count": 23
+ },
+ {
+  "name": "家居用品",
+  "pct": -0.99,
+  "leader": "家联科技",
+  "leader_pct": 14.58,
+  "up_count": 23,
+  "down_count": 75
+ },
+ {
+  "name": "煤炭开采加工",
+  "pct": -1.04,
+  "leader": "广汇能源",
+  "leader_pct": 3.47,
+  "up_count": 13,
+  "down_count": 20
+ },
+ {
+  "name": "证券",
+  "pct": -1.06,
+  "leader": "广发证券",
+  "leader_pct": 0.64,
+  "up_count": 5,
+  "down_count": 42
  }
 ]
