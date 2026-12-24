@@ -1,82 +1,82 @@
 [
  {
-  "name": "银行",
-  "pct": 1.18,
-  "leader": "长沙银行",
-  "leader_pct": 2.77,
-  "up_count": 40,
-  "down_count": 0
+  "name": "自动化设备",
+  "pct": 3.0,
+  "leader": "绿的谐波",
+  "leader_pct": 13.53,
+  "up_count": 83,
+  "down_count": 18
  },
  {
-  "name": "保险",
-  "pct": 1.12,
-  "leader": "中国人保",
-  "leader_pct": 2.85,
-  "up_count": 5,
-  "down_count": 0
+  "name": "汽车零部件",
+  "pct": 2.68,
+  "leader": "舜宇精工",
+  "leader_pct": 28.32,
+  "up_count": 236,
+  "down_count": 32
  },
  {
-  "name": "港口航运",
-  "pct": 0.05,
-  "leader": "宁波港",
-  "leader_pct": 4.01,
-  "up_count": 18,
-  "down_count": 17
- },
- {
-  "name": "公路铁路运输",
-  "pct": -0.02,
-  "leader": "皖通高速",
-  "leader_pct": 2.77,
-  "up_count": 20,
+  "name": "医疗服务",
+  "pct": 2.37,
+  "leader": "南模生物",
+  "leader_pct": 20.01,
+  "up_count": 45,
   "down_count": 10
  },
  {
-  "name": "油气开采及服务",
-  "pct": -0.2,
-  "leader": "海油工程",
-  "leader_pct": 4.23,
-  "up_count": 9,
-  "down_count": 10
+  "name": "通用设备",
+  "pct": 2.35,
+  "leader": "翔楼新材",
+  "leader_pct": 20.0,
+  "up_count": 193,
+  "down_count": 56
  },
  {
-  "name": "物流",
-  "pct": -0.78,
-  "leader": "东方嘉盛",
-  "leader_pct": 9.99,
-  "up_count": 14,
-  "down_count": 34
- },
- {
-  "name": "工程机械",
-  "pct": -0.92,
-  "leader": "五新智能",
-  "leader_pct": 4.29,
-  "up_count": 12,
-  "down_count": 23
- },
- {
-  "name": "家居用品",
-  "pct": -0.99,
-  "leader": "家联科技",
-  "leader_pct": 14.58,
-  "up_count": 23,
-  "down_count": 75
- },
- {
-  "name": "煤炭开采加工",
-  "pct": -1.04,
-  "leader": "广汇能源",
-  "leader_pct": 3.47,
-  "up_count": 13,
+  "name": "软件开发",
+  "pct": 2.09,
+  "leader": "思特奇",
+  "leader_pct": 11.86,
+  "up_count": 118,
   "down_count": 20
  },
  {
-  "name": "证券",
-  "pct": -1.06,
-  "leader": "广发证券",
-  "leader_pct": 0.64,
-  "up_count": 5,
-  "down_count": 42
+  "name": "电机",
+  "pct": 2.04,
+  "leader": "三协电机",
+  "leader_pct": 7.43,
+  "up_count": 21,
+  "down_count": 5
+ },
+ {
+  "name": "贵金属",
+  "pct": 1.78,
+  "leader": "西部黄金",
+  "leader_pct": 3.78,
+  "up_count": 13,
+  "down_count": 1
+ },
+ {
+  "name": "工程机械",
+  "pct": 1.63,
+  "leader": "恒立液压",
+  "leader_pct": 7.14,
+  "up_count": 23,
+  "down_count": 12
+ },
+ {
+  "name": "塑料制品",
+  "pct": 1.61,
+  "leader": "美新科技",
+  "leader_pct": 10.67,
+  "up_count": 53,
+  "down_count": 20
+ },
+ {
+  "name": "计算机设备",
+  "pct": 1.49,
+  "leader": "维宏股份",
+  "leader_pct": 12.26,
+  "up_count": 67,
+  "down_count": 14
  }
 ]
