@@ -53,7 +53,7 @@
    "name": "百润股份",
    "count": 32,
    "dec_count": 0,
-   "first_date": "2026-07-02",
+   "first_date": "",
    "last_date": "2026-09-04"
   },
   {
@@ -65,20 +65,20 @@
    "last_date": "2026-12-16"
   },
   {
+   "code": "601615",
+   "name": "明阳智能",
+   "count": 30,
+   "dec_count": 0,
+   "first_date": "2026-09-03",
+   "last_date": "2026-12-25"
+  },
+  {
    "code": "601717",
    "name": "中创智领",
    "count": 30,
    "dec_count": 0,
    "first_date": "2026-07-17",
    "last_date": "2026-12-02"
-  },
-  {
-   "code": "601615",
-   "name": "明阳智能",
-   "count": 29,
-   "dec_count": 0,
-   "first_date": "2026-09-03",
-   "last_date": "2026-12-24"
   },
   {
    "code": "002637",
@@ -91,10 +91,10 @@
   {
    "code": "600022",
    "name": "山东钢铁",
-   "count": 24,
+   "count": 25,
    "dec_count": 0,
    "first_date": "2026-09-23",
-   "last_date": "2026-12-24"
+   "last_date": "2026-12-25"
   },
   {
    "code": "301533",
@@ -227,21 +227,21 @@
    "last_date": "2026-06-15"
   },
   {
-   "code": "603299",
-   "name": "苏盐井神",
-   "count": 15,
-   "dec_count": 0,
-   "first_date": "2025-12-25",
-   "last_date": "2026-01-05"
-  },
-  {
    "code": "300441",
    "name": "鲍斯股份",
    "count": 14,
    "dec_count": 0,
    "first_date": "2026-05-27",
    "last_date": "2026-06-26"
+  },
+  {
+   "code": "002096",
+   "name": "易普力",
+   "count": 13,
+   "dec_count": 0,
+   "first_date": "2026-06-12",
+   "last_date": "2026-06-26"
   }
  ],
- "prior_range": "2025-12-24 ~ 2026-06-26"
+ "prior_range": "2025-12-25 ~ 2026-06-27"
 }
