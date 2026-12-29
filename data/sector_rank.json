@@ -1,82 +1,82 @@
 [
  {
-  "name": "港口航运",
-  "pct": 1.24,
-  "leader": "北部湾港",
-  "leader_pct": 5.23,
-  "up_count": 25,
+  "name": "软件开发",
+  "pct": 4.14,
+  "leader": "永信至诚",
+  "leader_pct": 20.01,
+  "up_count": 130,
   "down_count": 8
  },
  {
-  "name": "军工装备",
-  "pct": 1.18,
-  "leader": "*ST航图",
-  "leader_pct": 19.64,
-  "up_count": 55,
-  "down_count": 27
- },
- {
-  "name": "电池",
-  "pct": 1.14,
-  "leader": "ST南都",
-  "leader_pct": 14.84,
-  "up_count": 68,
-  "down_count": 37
- },
- {
-  "name": "元件",
-  "pct": 1.14,
-  "leader": "中京电子",
-  "leader_pct": 10.02,
-  "up_count": 48,
-  "down_count": 13
- },
- {
-  "name": "风电设备",
-  "pct": 1.1,
-  "leader": "大金重工",
-  "leader_pct": 10.02,
-  "up_count": 24,
+  "name": "计算机设备",
+  "pct": 3.47,
+  "leader": "云涌科技",
+  "leader_pct": 20.01,
+  "up_count": 75,
   "down_count": 7
  },
  {
-  "name": "通信设备",
-  "pct": 0.97,
-  "leader": "长进光子",
-  "leader_pct": 20.0,
-  "up_count": 47,
-  "down_count": 45
+  "name": "旅游及酒店",
+  "pct": 3.26,
+  "leader": "曲江文旅",
+  "leader_pct": 10.09,
+  "up_count": 33,
+  "down_count": 2
  },
  {
-  "name": "钢铁",
-  "pct": 0.91,
-  "leader": "华菱钢铁",
-  "leader_pct": 4.89,
-  "up_count": 34,
+  "name": "IT服务",
+  "pct": 2.87,
+  "leader": "志晟信息",
+  "leader_pct": 23.09,
+  "up_count": 117,
+  "down_count": 12
+ },
+ {
+  "name": "军工电子",
+  "pct": 2.8,
+  "leader": "邦彦技术",
+  "leader_pct": 15.1,
+  "up_count": 53,
+  "down_count": 6
+ },
+ {
+  "name": "通信设备",
+  "pct": 2.62,
+  "leader": "菲菱科思",
+  "leader_pct": 15.86,
+  "up_count": 80,
+  "down_count": 11
+ },
+ {
+  "name": "医疗服务",
+  "pct": 1.81,
+  "leader": "贝瑞基因",
+  "leader_pct": 7.76,
+  "up_count": 47,
   "down_count": 9
  },
  {
-  "name": "种植业与林业",
-  "pct": 0.86,
-  "leader": "万向德农",
-  "leader_pct": 9.98,
-  "up_count": 19,
-  "down_count": 10
+  "name": "金属新材料",
+  "pct": 1.8,
+  "leader": "英洛华",
+  "leader_pct": 9.97,
+  "up_count": 27,
+  "down_count": 7
  },
  {
-  "name": "电力",
-  "pct": 0.82,
-  "leader": "杭州热电",
-  "leader_pct": 9.99,
-  "up_count": 82,
-  "down_count": 19
+  "name": "通信服务",
+  "pct": 1.72,
+  "leader": "铜牛信息",
+  "leader_pct": 4.64,
+  "up_count": 36,
+  "down_count": 7
  },
  {
-  "name": "非金属材料",
-  "pct": 0.78,
-  "leader": "坤彩科技",
-  "leader_pct": 10.04,
-  "up_count": 9,
-  "down_count": 6
+  "name": "饮料制造",
+  "pct": 1.67,
+  "leader": "一鸣食品",
+  "leader_pct": 10.01,
+  "up_count": 38,
+  "down_count": 7
  }
 ]

@@ -11,7 +11,7 @@
   {
    "code": "002146",
    "name": "荣盛发展",
-   "count": 51,
+   "count": 50,
    "dec_count": 0,
    "first_date": "2026-06-30",
    "last_date": "2026-12-24"
@@ -49,6 +49,14 @@
    "last_date": "2026-12-16"
   },
   {
+   "code": "601615",
+   "name": "明阳智能",
+   "count": 32,
+   "dec_count": 0,
+   "first_date": "2026-09-03",
+   "last_date": "2026-12-29"
+  },
+  {
    "code": "002568",
    "name": "百润股份",
    "count": 32,
@@ -57,28 +65,20 @@
    "last_date": "2026-09-04"
   },
   {
-   "code": "601615",
-   "name": "明阳智能",
-   "count": 31,
-   "dec_count": 0,
-   "first_date": "2026-09-03",
-   "last_date": "2026-12-28"
-  },
-  {
-   "code": "601005",
-   "name": "重庆钢铁",
-   "count": 31,
-   "dec_count": 0,
-   "first_date": "2026-07-01",
-   "last_date": "2026-12-16"
-  },
-  {
    "code": "601717",
    "name": "中创智领",
    "count": 30,
    "dec_count": 0,
    "first_date": "2026-07-17",
    "last_date": "2026-12-02"
+  },
+  {
+   "code": "601005",
+   "name": "重庆钢铁",
+   "count": 28,
+   "dec_count": 0,
+   "first_date": "2026-07-01",
+   "last_date": "2026-12-16"
   },
   {
    "code": "002851",
@@ -97,6 +97,14 @@
    "last_date": "2026-09-11"
   },
   {
+   "code": "603124",
+   "name": "江南新材",
+   "count": 22,
+   "dec_count": 0,
+   "first_date": "2026-11-03",
+   "last_date": "2026-12-28"
+  },
+  {
    "code": "600022",
    "name": "山东钢铁",
    "count": 22,
@@ -111,21 +119,13 @@
    "dec_count": 0,
    "first_date": "2026-09-02",
    "last_date": "2026-11-16"
-  },
-  {
-   "code": "002601",
-   "name": "龙佰集团",
-   "count": 22,
-   "dec_count": 0,
-   "first_date": "2026-06-08",
-   "last_date": "2026-07-28"
   }
  ],
  "prior": [
   {
    "code": "603098",
    "name": "森特股份",
-   "count": 61,
+   "count": 62,
    "dec_count": 0,
    "first_date": "2025-12-29",
    "last_date": "2026-06-11"
@@ -133,7 +133,7 @@
   {
    "code": "002637",
    "name": "赞宇科技",
-   "count": 56,
+   "count": 54,
    "dec_count": 0,
    "first_date": "2026-03-19",
    "last_date": "2026-06-30"
@@ -141,7 +141,7 @@
   {
    "code": "600328",
    "name": "中盐化工",
-   "count": 27,
+   "count": 31,
    "dec_count": 0,
    "first_date": "2026-05-15",
    "last_date": "2026-06-23"
@@ -149,10 +149,10 @@
   {
    "code": "002832",
    "name": "比音勒芬",
-   "count": 26,
+   "count": 27,
    "dec_count": 0,
    "first_date": "2026-03-06",
-   "last_date": "2026-06-30"
+   "last_date": "2026-07-01"
   },
   {
    "code": "002096",
@@ -160,7 +160,7 @@
    "count": 24,
    "dec_count": 0,
    "first_date": "2026-06-12",
-   "last_date": "2026-06-30"
+   "last_date": "2026-07-01"
   },
   {
    "code": "300304",
@@ -173,31 +173,15 @@
   {
    "code": "600763",
    "name": "通策医疗",
-   "count": 21,
+   "count": 20,
    "dec_count": 0,
    "first_date": "2026-02-13",
    "last_date": "2026-06-10"
   },
   {
-   "code": "600760",
-   "name": "中航沈飞",
-   "count": 21,
-   "dec_count": 0,
-   "first_date": "2026-06-04",
-   "last_date": "2026-06-05"
-  },
-  {
-   "code": "603031",
-   "name": "安孚科技",
-   "count": 18,
-   "dec_count": 0,
-   "first_date": "2026-03-17",
-   "last_date": "2026-06-18"
-  },
-  {
    "code": "600873",
    "name": "梅花生物",
-   "count": 18,
+   "count": 19,
    "dec_count": 0,
    "first_date": "2026-04-22",
    "last_date": "2026-04-30"
@@ -219,6 +203,14 @@
    "last_date": "2026-06-24"
   },
   {
+   "code": "603031",
+   "name": "安孚科技",
+   "count": 16,
+   "dec_count": 0,
+   "first_date": "2026-03-17",
+   "last_date": "2026-06-16"
+  },
+  {
    "code": "002517",
    "name": "恺英网络",
    "count": 16,
@@ -237,11 +229,19 @@
   {
    "code": "600765",
    "name": "中航重机",
-   "count": 15,
+   "count": 14,
    "dec_count": 0,
    "first_date": "2026-03-16",
    "last_date": "2026-06-15"
+  },
+  {
+   "code": "600684",
+   "name": "珠江股份",
+   "count": 13,
+   "dec_count": 0,
+   "first_date": "2026-06-23",
+   "last_date": "2026-06-30"
   }
  ],
- "prior_range": "2025-12-28 ~ 2026-06-30"
+ "prior_range": "2025-12-29 ~ 2026-07-01"
 }
