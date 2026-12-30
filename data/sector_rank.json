@@ -1,82 +1,82 @@
 [
  {
-  "name": "软件开发",
-  "pct": 4.14,
-  "leader": "永信至诚",
-  "leader_pct": 20.01,
-  "up_count": 130,
+  "name": "小金属",
+  "pct": 2.13,
+  "leader": "章源钨业",
+  "leader_pct": 10.01,
+  "up_count": 21,
   "down_count": 8
  },
  {
-  "name": "计算机设备",
-  "pct": 3.47,
-  "leader": "云涌科技",
-  "leader_pct": 20.01,
-  "up_count": 75,
-  "down_count": 7
+  "name": "港口航运",
+  "pct": 1.82,
+  "leader": "海通发展",
+  "leader_pct": 8.5,
+  "up_count": 31,
+  "down_count": 5
  },
  {
-  "name": "旅游及酒店",
-  "pct": 3.26,
-  "leader": "曲江文旅",
-  "leader_pct": 10.09,
-  "up_count": 33,
-  "down_count": 2
+  "name": "保险",
+  "pct": 1.49,
+  "leader": "中国太保",
+  "leader_pct": 2.66,
+  "up_count": 5,
+  "down_count": 0
  },
  {
-  "name": "IT服务",
-  "pct": 2.87,
-  "leader": "志晟信息",
-  "leader_pct": 23.09,
-  "up_count": 117,
-  "down_count": 12
+  "name": "电池",
+  "pct": 1.33,
+  "leader": "海科新源",
+  "leader_pct": 19.99,
+  "up_count": 64,
+  "down_count": 42
  },
  {
-  "name": "军工电子",
-  "pct": 2.8,
-  "leader": "邦彦技术",
-  "leader_pct": 15.1,
-  "up_count": 53,
-  "down_count": 6
- },
- {
-  "name": "通信设备",
-  "pct": 2.62,
-  "leader": "菲菱科思",
-  "leader_pct": 15.86,
-  "up_count": 80,
+  "name": "钢铁",
+  "pct": 1.05,
+  "leader": "中南股份",
+  "leader_pct": 10.0,
+  "up_count": 30,
   "down_count": 11
  },
  {
-  "name": "医疗服务",
-  "pct": 1.81,
-  "leader": "贝瑞基因",
-  "leader_pct": 7.76,
-  "up_count": 47,
-  "down_count": 9
+  "name": "银行",
+  "pct": 1.01,
+  "leader": "浦发银行",
+  "leader_pct": 3.34,
+  "up_count": 40,
+  "down_count": 0
  },
  {
-  "name": "金属新材料",
-  "pct": 1.8,
-  "leader": "英洛华",
-  "leader_pct": 9.97,
-  "up_count": 27,
-  "down_count": 7
+  "name": "白酒",
+  "pct": 0.84,
+  "leader": "今世缘",
+  "leader_pct": 3.58,
+  "up_count": 13,
+  "down_count": 6
  },
  {
-  "name": "通信服务",
-  "pct": 1.72,
-  "leader": "铜牛信息",
-  "leader_pct": 4.64,
-  "up_count": 36,
-  "down_count": 7
+  "name": "煤炭开采加工",
+  "pct": 0.72,
+  "leader": "晋控煤业",
+  "leader_pct": 5.49,
+  "up_count": 24,
+  "down_count": 10
  },
  {
-  "name": "饮料制造",
-  "pct": 1.67,
-  "leader": "一鸣食品",
-  "leader_pct": 10.01,
-  "up_count": 38,
-  "down_count": 7
+  "name": "影视院线",
+  "pct": 0.49,
+  "leader": "ST华谊",
+  "leader_pct": 20.23,
+  "up_count": 8,
+  "down_count": 12
+ },
+ {
+  "name": "贸易",
+  "pct": 0.46,
+  "leader": "中成股份",
+  "leader_pct": 10.0,
+  "up_count": 6,
+  "down_count": 8
  }
 ]

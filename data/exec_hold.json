@@ -11,7 +11,7 @@
   {
    "code": "002146",
    "name": "荣盛发展",
-   "count": 50,
+   "count": 49,
    "dec_count": 0,
    "first_date": "2026-06-30",
    "last_date": "2026-12-24"
@@ -51,18 +51,10 @@
   {
    "code": "601615",
    "name": "明阳智能",
-   "count": 32,
+   "count": 33,
    "dec_count": 0,
    "first_date": "2026-09-03",
-   "last_date": "2026-12-29"
-  },
-  {
-   "code": "002568",
-   "name": "百润股份",
-   "count": 32,
-   "dec_count": 0,
-   "first_date": "2026-07-02",
-   "last_date": "2026-09-04"
+   "last_date": "2026-12-30"
   },
   {
    "code": "601717",
@@ -71,6 +63,14 @@
    "dec_count": 0,
    "first_date": "2026-07-17",
    "last_date": "2026-12-02"
+  },
+  {
+   "code": "002568",
+   "name": "百润股份",
+   "count": 30,
+   "dec_count": 0,
+   "first_date": "2026-07-02",
+   "last_date": "2026-09-04"
   },
   {
    "code": "601005",
@@ -99,18 +99,10 @@
   {
    "code": "603124",
    "name": "江南新材",
-   "count": 22,
+   "count": 23,
    "dec_count": 0,
    "first_date": "2026-11-03",
    "last_date": "2026-12-28"
-  },
-  {
-   "code": "600022",
-   "name": "山东钢铁",
-   "count": 22,
-   "dec_count": 0,
-   "first_date": "2026-09-23",
-   "last_date": "2026-12-25"
   },
   {
    "code": "301267",
@@ -119,21 +111,29 @@
    "dec_count": 0,
    "first_date": "2026-09-02",
    "last_date": "2026-11-16"
+  },
+  {
+   "code": "002416",
+   "name": "爱施德",
+   "count": 21,
+   "dec_count": 0,
+   "first_date": "2026-12-10",
+   "last_date": "2026-12-29"
   }
  ],
  "prior": [
   {
    "code": "603098",
    "name": "森特股份",
-   "count": 62,
+   "count": 64,
    "dec_count": 0,
-   "first_date": "2025-12-29",
+   "first_date": "2026-01-05",
    "last_date": "2026-06-11"
   },
   {
    "code": "002637",
    "name": "赞宇科技",
-   "count": 54,
+   "count": 56,
    "dec_count": 0,
    "first_date": "2026-03-19",
    "last_date": "2026-06-30"
@@ -141,7 +141,7 @@
   {
    "code": "600328",
    "name": "中盐化工",
-   "count": 31,
+   "count": 30,
    "dec_count": 0,
    "first_date": "2026-05-15",
    "last_date": "2026-06-23"
@@ -149,18 +149,18 @@
   {
    "code": "002832",
    "name": "比音勒芬",
-   "count": 27,
+   "count": 28,
    "dec_count": 0,
    "first_date": "2026-03-06",
-   "last_date": "2026-07-01"
+   "last_date": "2026-07-02"
   },
   {
    "code": "002096",
    "name": "易普力",
-   "count": 24,
+   "count": 26,
    "dec_count": 0,
    "first_date": "2026-06-12",
-   "last_date": "2026-07-01"
+   "last_date": "2026-07-02"
   },
   {
    "code": "300304",
@@ -171,25 +171,9 @@
    "last_date": "2026-05-26"
   },
   {
-   "code": "600763",
-   "name": "通策医疗",
-   "count": 20,
-   "dec_count": 0,
-   "first_date": "2026-02-13",
-   "last_date": "2026-06-10"
-  },
-  {
-   "code": "600873",
-   "name": "梅花生物",
-   "count": 19,
-   "dec_count": 0,
-   "first_date": "2026-04-22",
-   "last_date": "2026-04-30"
-  },
-  {
    "code": "002024",
    "name": "ST易购",
-   "count": 17,
+   "count": 21,
    "dec_count": 0,
    "first_date": "2026-05-27",
    "last_date": "2026-06-29"
@@ -197,18 +181,34 @@
   {
    "code": "300760",
    "name": "迈瑞医疗",
-   "count": 17,
+   "count": 19,
    "dec_count": 0,
    "first_date": "2026-02-13",
    "last_date": "2026-06-24"
   },
   {
+   "code": "600763",
+   "name": "通策医疗",
+   "count": 19,
+   "dec_count": 0,
+   "first_date": "2026-02-13",
+   "last_date": "2026-06-10"
+  },
+  {
    "code": "603031",
    "name": "安孚科技",
-   "count": 16,
+   "count": 18,
    "dec_count": 0,
    "first_date": "2026-03-17",
-   "last_date": "2026-06-16"
+   "last_date": "2026-06-18"
+  },
+  {
+   "code": "600873",
+   "name": "梅花生物",
+   "count": 18,
+   "dec_count": 0,
+   "first_date": "2026-04-22",
+   "last_date": "2026-04-30"
   },
   {
    "code": "002517",
@@ -229,19 +229,19 @@
   {
    "code": "600765",
    "name": "中航重机",
-   "count": 14,
+   "count": 15,
    "dec_count": 0,
    "first_date": "2026-03-16",
    "last_date": "2026-06-15"
   },
   {
-   "code": "600684",
-   "name": "珠江股份",
-   "count": 13,
+   "code": "300190",
+   "name": "维尔利",
+   "count": 14,
    "dec_count": 0,
-   "first_date": "2026-06-23",
-   "last_date": "2026-06-30"
+   "first_date": "2026-01-15",
+   "last_date": "2026-04-08"
   }
  ],
- "prior_range": "2025-12-29 ~ 2026-07-01"
+ "prior_range": "2025-12-30 ~ 2026-07-02"
 }
