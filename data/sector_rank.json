@@ -1,82 +1,82 @@
 [
  {
-  "name": "小金属",
-  "pct": 2.13,
-  "leader": "章源钨业",
-  "leader_pct": 10.01,
-  "up_count": 21,
-  "down_count": 8
- },
- {
-  "name": "港口航运",
-  "pct": 1.82,
-  "leader": "海通发展",
-  "leader_pct": 8.5,
-  "up_count": 31,
-  "down_count": 5
- },
- {
-  "name": "保险",
-  "pct": 1.49,
-  "leader": "中国太保",
-  "leader_pct": 2.66,
-  "up_count": 5,
+  "name": "软件开发",
+  "pct": 7.71,
+  "leader": "众诚科技",
+  "leader_pct": 29.97,
+  "up_count": 139,
   "down_count": 0
  },
  {
-  "name": "电池",
-  "pct": 1.33,
-  "leader": "海科新源",
+  "name": "IT服务",
+  "pct": 5.21,
+  "leader": "博睿数据",
   "leader_pct": 19.99,
-  "up_count": 64,
-  "down_count": 42
+  "up_count": 123,
+  "down_count": 4
  },
  {
-  "name": "钢铁",
-  "pct": 1.05,
-  "leader": "中南股份",
-  "leader_pct": 10.0,
-  "up_count": 30,
-  "down_count": 11
+  "name": "计算机设备",
+  "pct": 4.97,
+  "leader": "同有科技",
+  "leader_pct": 19.98,
+  "up_count": 79,
+  "down_count": 4
  },
  {
-  "name": "银行",
-  "pct": 1.01,
-  "leader": "浦发银行",
-  "leader_pct": 3.34,
-  "up_count": 40,
-  "down_count": 0
+  "name": "通信服务",
+  "pct": 4.3,
+  "leader": "南凌科技",
+  "leader_pct": 11.76,
+  "up_count": 39,
+  "down_count": 2
  },
  {
-  "name": "白酒",
-  "pct": 0.84,
-  "leader": "今世缘",
-  "leader_pct": 3.58,
-  "up_count": 13,
-  "down_count": 6
+  "name": "军工电子",
+  "pct": 3.57,
+  "leader": "邦彦技术",
+  "leader_pct": 20.0,
+  "up_count": 59,
+  "down_count": 3
  },
  {
-  "name": "煤炭开采加工",
-  "pct": 0.72,
-  "leader": "晋控煤业",
-  "leader_pct": 5.49,
-  "up_count": 24,
-  "down_count": 10
+  "name": "工业金属",
+  "pct": 3.36,
+  "leader": "洛阳钼业",
+  "leader_pct": 10.03,
+  "up_count": 53,
+  "down_count": 2
  },
  {
-  "name": "影视院线",
-  "pct": 0.49,
-  "leader": "ST华谊",
-  "leader_pct": 20.23,
-  "up_count": 8,
-  "down_count": 12
+  "name": "通信设备",
+  "pct": 3.21,
+  "leader": "鑫巨宏",
+  "leader_pct": 148.82,
+  "up_count": 80,
+  "down_count": 14
  },
  {
-  "name": "贸易",
-  "pct": 0.46,
-  "leader": "中成股份",
-  "leader_pct": 10.0,
-  "up_count": 6,
+  "name": "医疗服务",
+  "pct": 3.16,
+  "leader": "药康生物",
+  "leader_pct": 11.03,
+  "up_count": 52,
+  "down_count": 3
+ },
+ {
+  "name": "互联网电商",
+  "pct": 2.87,
+  "leader": "ST易购",
+  "leader_pct": 7.61,
+  "up_count": 18,
+  "down_count": 2
+ },
+ {
+  "name": "文化传媒",
+  "pct": 2.83,
+  "leader": "荣信文化",
+  "leader_pct": 20.02,
+  "up_count": 77,
   "down_count": 8
  }
 ]
