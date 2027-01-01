@@ -125,7 +125,7 @@
   {
    "code": "603098",
    "name": "森特股份",
-   "count": 67,
+   "count": 62,
    "dec_count": 0,
    "first_date": "2026-01-05",
    "last_date": "2026-06-11"
@@ -141,10 +141,10 @@
   {
    "code": "600328",
    "name": "中盐化工",
-   "count": 31,
+   "count": 30,
    "dec_count": 0,
    "first_date": "2026-05-15",
-   "last_date": "2026-06-18"
+   "last_date": "2026-06-23"
   },
   {
    "code": "002832",
@@ -153,14 +153,6 @@
    "dec_count": 0,
    "first_date": "2026-03-06",
    "last_date": "2026-07-03"
-  },
-  {
-   "code": "002517",
-   "name": "恺英网络",
-   "count": 28,
-   "dec_count": 0,
-   "first_date": "2026-06-10",
-   "last_date": "2026-06-10"
   },
   {
    "code": "002096",
@@ -195,6 +187,22 @@
    "last_date": "2026-06-18"
   },
   {
+   "code": "600873",
+   "name": "梅花生物",
+   "count": 18,
+   "dec_count": 0,
+   "first_date": "2026-04-22",
+   "last_date": "2026-04-30"
+  },
+  {
+   "code": "002024",
+   "name": "ST易购",
+   "count": 17,
+   "dec_count": 0,
+   "first_date": "2026-05-27",
+   "last_date": "2026-06-29"
+  },
+  {
    "code": "300760",
    "name": "迈瑞医疗",
    "count": 17,
@@ -203,12 +211,12 @@
    "last_date": "2026-06-24"
   },
   {
-   "code": "600873",
-   "name": "梅花生物",
-   "count": 17,
+   "code": "002517",
+   "name": "恺英网络",
+   "count": 16,
    "dec_count": 0,
-   "first_date": "2026-04-22",
-   "last_date": "2026-04-30"
+   "first_date": "2026-06-10",
+   "last_date": "2026-06-10"
   },
   {
    "code": "601666",
@@ -233,15 +241,7 @@
    "dec_count": 0,
    "first_date": "2026-06-23",
    "last_date": "2026-07-03"
-  },
-  {
-   "code": "603808",
-   "name": "歌力思",
-   "count": 13,
-   "dec_count": 0,
-   "first_date": "2026-06-02",
-   "last_date": "2026-06-30"
   }
  ],
- "prior_range": "2025-12-31 ~ 2026-07-03"
+ "prior_range": "2026-01-01 ~ 2026-07-04"
 }
